@@ -1,0 +1,9 @@
+{
+ "environment":"synthetic",
+ "policy":"paid-by-value/v1",
+ "cases":[
+   {"id":"count-low","mask":255,"partial":180,"received":900,"full":8,"decision":1},
+   {"id":"one-short","mask":511,"partial":89,"received":899,"full":9,"decision":1},
+   {"id":"exact","mask":511,"partial":90,"received":900,"full":9,"decision":2}
+ ]
+}
