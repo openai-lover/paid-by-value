@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-25T10:28:37.567Z",
+  "chainId": 97,
+  "account": "0x00000000000000000000000000000000041aa001",
+  "contractAddress": "0x85a1a12ebd8F7D4039034885Fc0B507FC0d47FC1",
+  "kind": "Synthetic SDK input proofs for local fork only",
+  "ms": [
+    7755,
+    3910,
+    3949,
+    3942
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "observedAt": "2026-12-25T10:23:17.098Z",
+  "chainId": 97,
+  "blockNumber": "150518514",
+  "hash": "0xc02fd77382a235ad0f1c9ac8dc3d84ba78f3d556297b6f4a236b0be82e3ecfc1",
+  "kind": "BSC testnet read only",
+  "records": [
+    {
+      "label": "codeHash 0xbD875FBC6048461f703691793049Da082CeF9e78",
+      "result": "0x4dd1ec8423d73471628d29a7581964d9133e1b2ba7922f242d2a7466fc61af83",
+      "elapsedMs": 46.2
+    },
+    {
+      "label": "codeHash 0x7bDfa66E82659de3e47C6bc69E97B82f7142441E",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "elapsedMs": 41.9
+    },
+    {
+      "label": "codeHash 0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "elapsedMs": 48.6
+    },
+    {
+      "label": "codeHash 0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "elapsedMs": 41.1
+    },
+    {
+      "label": "codeHash 0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43",
+      "result": "0xeaf4f83594315ed385f73c8af34a4946c9afc5eca1c74cac16ad29c6b64a2b48",
+      "elapsedMs": 391.5
+    },
+    {
+      "label": "codeHash 0xDd378841F0125656b97818d9d371e1027Df4c424",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "elapsedMs": 49.1
+    },
+    {
+      "label": "codeHash 0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "elapsedMs": 46.3
+    },
+    {
+      "label": "EIP1967 implementation slot 0xbD875FBC6048461f703691793049Da082CeF9e78",
+      "result": "0x000000000000000000000000c2200ccdb8900a7678f0223528536332c2496795",
+      "elapsedMs": 49.6
+    },
+    {
+      "label": "codeHash 0xc2200ccdb8900a7678f0223528536332c2496795",
+      "result": "0x6d98842582269352d60edda8eb3537701b4efbbfcbbab4b4081e454d0a1908be",
+      "elapsedMs": 66.4
+    },
+    {
+      "label": "name() view returns (string)",
+      "result": "Confidential USDC (Mock)",
+      "elapsedMs": 49.1
+    },
+    {
+      "label": "symbol() view returns (string)",
+      "result": "cUSDCMock",
+      "elapsedMs": 41.1
+    },
+    {
+      "label": "decimals() view returns (uint8)",
+      "result": 6,
+      "elapsedMs": 48.2
+    },
+    {
+      "label": "rate() view returns (uint256)",
+      "result": "1",
+      "elapsedMs": 41.2
+    },
+    {
+      "label": "underlying() view returns (address)",
+      "result": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC",
+      "elapsedMs": 39.8
+    },
+    {
+      "label": "decimals() view returns (uint8)",
+      "result": 6,
+      "elapsedMs": 42.1
+    },
+    {
+      "label": "getMaxHCUPerTx() view returns (uint256)",
+      "result": "20000000",
+      "elapsedMs": 51.1
+    },
+    {
+      "label": "getMaxHCUDepthPerTx() view returns (uint256)",
+      "result": "5000000",
+      "elapsedMs": 43.4
+    },
+    {
+      "label": "getGlobalHCUCapPerBlock() view returns (uint256)",
+      "result": "281474976710655",
+      "elapsedMs": 40.3
+    },
+    {
+      "label": "getBlockMeter() view returns (uint256)",
+      "result": "150518514",
+      "elapsedMs": 47.9
+    }
+  ],
+  "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "hcu": "0x7bDfa66E82659de3e47C6bc69E97B82f7142441E",
+  "acl": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+  "kms": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+  "underlying": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC"
+}

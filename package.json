@@ -1,0 +1,38 @@
+{
+  "name": "paid-by-value",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@fhevm/solidity": "^0.11.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@foundry-rs/anvil": "^1.7.1",
+    "@foundry-rs/forge": "^1.7.1",
+    "@openzeppelin/confidential-contracts": "^0.5.3",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@types/node": "^26.6.12",
+    "@zama-fhe/sdk": "^3.10.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "viem": "^2.58.15",
+    "vite": "^8.4.6"
+  },
+  "scripts": {
+    "build": "vite build --base=./",
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "forge fmt --check contracts tests",
+    "test": "node --import tsx --test tests/*.test.ts && forge build --skip test",
+    "probe": "node scripts/probe.mjs",
+    "verify:case": "node --import tsx scripts/verify.ts",
+    "fork": "forge test --isolate --fork-url \"${BSC_TESTNET_RPC_URL:-https://bsc-testnet-rpc.publicnode.com}\" --fork-block-number \"${FORK_BLOCK:-150518514}\" -vv"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "forge-std": "https://codeload.github.com/foundry-rs/forge-std/tar.gz/978ac6fadb62f5f0b723c996f64be52eddba6801"
+  }
+}

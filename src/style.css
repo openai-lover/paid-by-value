@@ -1,0 +1,68 @@
+:root{--ink:#111f39;--blue:#1647d2;--tint:#eef3ff;--amber:#975000;--line:#cbd5e7;--light:#53617a;font:16px/1.4 'IBM Plex Sans',sans-serif;font-variant-numeric:tabular-nums;color:var(--ink);background:#edf2fa}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,dl,dd{margin:0}
+main{margin:0 auto;width:min(1150px,92%)}
+header,.brand,.title,.legend,.topic,.handle,.explore,nav{display:flex;align-items:center;gap:12px}
+header{padding:18px 0 15px;border-bottom:1px solid #c4d1e5}
+.brand{font-size:24px;font-weight:600;letter-spacing:-1px}
+.brand svg{color:var(--blue)}
+header span{margin-right:auto;border-left:1px solid #a0afc6;padding-left:14px;color:var(--light)}
+button,summary{font:500 15px/1.2 'IBM Plex Sans',sans-serif;min-height:44px;border-radius:6px;background:transparent;color:inherit;border:1px solid #9eafc9;cursor:pointer;padding:0 18px}
+button:hover,summary:hover{background:#e0e9fc}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.title{margin:clamp(16px,3.3vh,40px) 0 20px;justify-content:space-between}
+h1{font-size:clamp(35px,3.65vw,54px);font-weight:600;letter-spacing:-.052em;line-height:1.1}
+#kind{color:#26467a;font-weight:500;font-size:15px}
+#sheet{background:white;border-top:4px solid var(--blue);padding:0 30px;box-shadow:0 4px 14px #20335d09;min-height:350px;display:flex;flex-direction:column;justify-content:space-between}
+.legend,.topic,.handle{padding:12px 0;justify-content:space-between;border-bottom:1px solid var(--line)}
+.legend span,.name span,.amount span,.role p,.result p{color:var(--light)}
+.invoice{display:grid;grid-template-columns:135px 1fr 127px;gap:18px;align-items:center;padding:15px 0}
+.invoice+.invoice{border-top:1px dashed var(--line)}
+.name,.amount{display:flex;flex-direction:column;font-size:15px}
+.name b{font-size:18px}
+strong{font-size:43px;font-weight:600;line-height:1.04;letter-spacing:-.045em}
+small{font-size:24px}
+.cells{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.cells div{background:var(--tint);border-radius:3px;color:var(--blue);display:grid;text-align:center;padding:6px 0}
+.cells span{font-size:13px;line-height:1.15}
+.cells b{font-size:23px}
+.cells .unpaid{color:var(--amber);background:#fff2de}
+.cells .big{outline:2px solid currentColor;outline-offset:-2px}
+.track{height:9px;border-radius:9px;overflow:hidden;background:#e1e7f2;margin-top:12px}
+.track i{display:block;height:100%;background:var(--blue);animation:grow .6s ease-out;transform-origin:left}
+.amount{text-align:right;color:var(--blue)}
+.amount strong{font-size:50px}
+.note{padding:13px 0;font-size:16px;border-top:1px solid var(--line);color:#394762}
+nav{margin:20px 0 15px;gap:9px}
+[data-run]{min-height:50px;color:white;background:var(--blue);font-size:17px;min-width:250px;border:0;font-weight:600}
+[data-run]:hover{background:#0f369f}
+[data-fault]{margin-left:auto;border-color:transparent;color:var(--amber)}
+.explore{border-top:1px solid var(--line);font-size:15px}
+.explore button{padding:0 4px;color:var(--blue);border:0;text-decoration:underline;text-underline-offset:4px}
+footer{font-size:14px;color:var(--light);margin-bottom:15px}
+h2{font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1.15}
+h3{font-weight:600;font-size:21px}
+code,pre{font:500 14px/1.6 'IBM Plex Mono',monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.handle{background:#142740;color:white;border:0;padding:12px 18px;margin-top:13px;gap:10px}
+.duo{display:grid;grid-template-columns:repeat(2,1fr);align-items:center;gap:16px;padding:16px 0}
+.role,.result{padding:17px 22px;border-left:4px solid var(--blue);background:#f3f7ff}
+.role h3,.result h3{color:var(--blue);font-size:clamp(22px,2.2vw,32px);line-height:1.15;letter-spacing:-.04em;margin:9px 0}
+.amber{border-color:var(--amber);background:#fff7e9}
+.amber h3{color:var(--amber)}
+.result strong{font-size:52px}
+.result b{display:block;margin-bottom:6px}
+dialog{width:min(880px,94vw);max-height:90dvh;overflow:auto;padding:25px 30px;border:none;border-top:5px solid var(--blue);color:inherit}
+dialog::backdrop{background:#0d1e3b99}
+dialog p{margin:7px 0 13px}
+dt{font-weight:600}
+dl{display:grid;grid-template-columns:170px 1fr;font-size:15px;gap:5px;margin-bottom:13px}
+a{color:var(--blue);overflow-wrap:anywhere}
+pre{background:#eef3ff;padding:12px;margin:7px 0}
+summary{padding:10px}
+[data-close]{float:right}
+@keyframes grow{from{transform:scaleX(.05)}}
+@media(min-height:835px) and (min-width:970px){header{padding-top:30px}#sheet{min-height:425px}.invoice{padding:23px 0}.cells div{padding:10px 0}.title{margin:36px 0 30px}.note,.legend{padding:17px 0}nav{margin:24px 0}.explore{padding:8px 0}.duo{padding:20px 0}.role,.result{padding:26px 25px}}
+@media(max-width:970px){.title,.handle,.topic{flex-wrap:wrap}#sheet{padding:0 18px}.invoice{grid-template-columns:104px 1fr 100px;gap:9px}.cells{gap:3px}.cells b{font-size:18px}.cells span{font-size:12px}.amount strong{font-size:40px}.duo{gap:10px}.role,.result{padding:13px}}
+@media(max-width:740px){main{width:93%}header{padding:10px 0;justify-content:space-between}header span{display:none}.brand{font-size:20px;gap:6px}.brand svg{width:28px;height:28px}h1{font-size:33px}.title{margin:15px 0 12px;gap:6px}#sheet{padding:0 12px;min-height:330px}.legend,.topic{flex-direction:column;align-items:start;gap:2px;font-size:14px}.legend{padding:9px 0}.legend b{display:none}.invoice{grid-template-columns:1fr auto;gap:10px;padding:12px 0}.record{grid-row:2;grid-column:span 2}.amount,.name{display:block;font-size:13px}.name span{display:none}.name b{margin-right:8px;font-size:16px}.amount span{display:block}.amount strong,strong{font-size:29px}small{font-size:16px}.cells div{padding:4px 0}.cells b{font-size:15px}.track{height:6px;margin-top:7px}.explore,nav{display:grid;grid-template-columns:1fr 1fr;gap:5px}.explore{padding-top:8px}.explore b{padding-left:7px}.explore button{text-align:left}button{padding:0 9px;font-size:14px}[data-run],[data-fault]{grid-column:span 2;width:100%}.note,.role p,.result p{font-size:14px}.note{padding:10px 0}nav{margin:12px 0}.handle{padding:10px;gap:4px}code,pre{font-size:12px}.duo{display:grid;grid-template-columns:1fr;padding:10px 0}.role h3,.result h3{font-size:23px;margin:4px 0}.role,.result{padding:10px 12px}.result strong{font-size:32px}h2{font-size:24px}dialog{padding:16px}dl{display:block;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}

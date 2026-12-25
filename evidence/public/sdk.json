@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-25T10:27:56.978Z",
+  "chainId": 97,
+  "account": "0x00000000000000000000000000000000041aa001",
+  "contractAddress": "0x85a1a12ebd8F7D4039034885Fc0B507FC0d47FC1",
+  "kind": "Synthetic challenge on the public SDK. No contract broadcast.",
+  "ms": 9080,
+  "proofBytes": 230,
+  "handles": 1
+}
