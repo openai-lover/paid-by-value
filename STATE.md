@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# SUBMITTED · Paid by Value
 
-Latest verified public revision [a0ef691529](https://github.com/openai-lover/paid-by-value/commit/a0ef691529cbe9d7f21e002bf33cc7d542bb79f5) · [App](https://paid-by-value-kyuminkim.vercel.app/) · [Video](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · Zama · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://paid-by-value-kyuminkim.vercel.app/) · [Pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136421031875350578) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+The [HackQuest project](https://www.hackquest.io/ko/projects/Paid-by-Value) received a submission success message for Zama. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
+
+The public Zama executor accepted 31 matching synthetic inputs and rejected two mismatches in read-only calls. The public application deployment and signed decryption are outstanding. [Testnet evidence](../evidence/testnet/README.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 2026-12-25 10:44 UTC · 21 days 13 hours until the published cutoff.
 

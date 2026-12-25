@@ -1,0 +1,60 @@
+{
+  "recordedAt": "2026-12-25T11:18:01.097666+00:00",
+  "scope": "Clean install under Node 25.9.0 on macOS arm64. Extracted test summaries. All contract state changes occur inside the local fork.",
+  "commands": [
+    "npm ci --no-audit --no-fund",
+    "npm run lint",
+    "npm run typecheck",
+    "npm test",
+    "npm run verify:case",
+    "npm run verify:testnet",
+    "npm run build",
+    "npm run verify:fork"
+  ],
+  "resultLines": [
+    "✔ 97,792 public cases compared with an independent count and fraction (209.0245ms)",
+    "✔ public extremes are both excluded by supplier concentration (0.129125ms)",
+    "✔ 880 vs 920, exact 900 vs 899, count of 8 with 900 received (0.105958ms)",
+    "✔ exactly half is allowed. Over half, missing, disagreements and excess transfers require review (0.141334ms)",
+    "✔ amounts one through the asset cap stay within 64-bit arithmetic (0.111ms)",
+    "✔ public testnet record agrees with the pinned fixture and recorded contract identities (250.769667ms)",
+    "✔ offline testnet checker rejects contradictory records and marks missing files inconclusive (969.675125ms)",
+    "✔ Forge runner propagates a native command failure (136.922833ms)",
+    "✔ synthetic SDK transport distinguishes ACL failure, cancellation and stale wallet response (1.438167ms)",
+    "✔ CLI rejects misattribution, modified data and unsupported chain, holds incomplete evidence (710.253ms)",
+    "ℹ tests 10",
+    "ℹ suites 0",
+    "ℹ pass 10",
+    "ℹ fail 0",
+    "ℹ cancelled 0",
+    "ℹ skipped 0",
+    "ℹ todo 0",
+    "ℹ duration_ms 1528.002291",
+    "verified — stored evidence consistency only. 31 synthetic SDK handles matched. Two expected EVM reverts. Public ACL for both roles was false.",
+    "9e1ea53b02e69abf6272c8cdfa27e9ad5d66d19fce70299cf20bf0bace327c45  dist/index.html",
+    "[PASS] test_emptyProofRejected() (gas: 917472)",
+    "[PASS] test_fullRound() (gas: 23133214)",
+    "[PASS] test_fundedRequest() (gas: 1568898)",
+    "[PASS] test_notOperator() (gas: 1071368)",
+    "[PASS] test_roster() (gas: 5294046)",
+    "[PASS] test_zeroRequest() (gas: 1568930)",
+    "[PASS] test_sdkReceipt() (gas: 2445106)",
+    "[PASS] test_sdkRound() (gas: 28241059)",
+    "Ran 2 test suites in 119.07ms (53.68ms CPU time): 8 tests passed, 0 failed, 0 skipped (8 total tests)",
+    "verified — pinned local EVM execution only. Public transactions inconclusive.",
+    "CHECK COMPLETE"
+  ],
+  "repeatRpc": {
+    "finishedAt": "2026-12-25T11:17:30.865Z",
+    "blockNumber": 150524499,
+    "blockHash": "0x9e88d112cad4b2a79ddb2dcd633f1f31912f6b1e1f8e4fbb7b6e88907bb9f229",
+    "queries": 49,
+    "observationsMatchedExcludingTimes": 46
+  },
+  "scriptSha256": {
+    "evidence/testnet/verify-record.mjs": "08b44ccbff01f6456638849a9482c5fd7f15559295f0875c6367ed076ca135b2",
+    "evidence/testnet/read-only.mjs": "2b69e27c10fed4e2b93507ef1584e21cc75c38ec4d651c57b44086ca239abef4",
+    "scripts/run-forge.mjs": "3ee2162997a017f5890a32cf2aca4ca7e5d007e79216c8139fccd9ffadae39b1",
+    "tests/public-rpc.test.ts": "f5d15c56959287cbf0889d59c1f4890f4ef266424eb93e15e81c3f66c5334089"
+  }
+}

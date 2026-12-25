@@ -1,0 +1,271 @@
+{
+  "project": "paid-by-value",
+  "startedAt": "2026-12-25T11:08:13.257Z",
+  "node": "v25.9.0",
+  "viem": "2.58.15",
+  "status": "verified in the stated read-only scope",
+  "scriptSha256": "2b69e27c10fed4e2b93507ef1584e21cc75c38ec4d651c57b44086ca239abef4",
+  "chainId": 97,
+  "rpc": "https://bsc-testnet-rpc.publicnode.com",
+  "rpcCount": 49,
+  "measurements": [
+    {
+      "name": "FHEVM executor bytecode",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "ms": 43.7
+    },
+    {
+      "name": "FHEVM executor EIP-1967 implementation",
+      "result": "0xe2A3b0d4B711972AF0bDf7C922843c6Bb85Ac784",
+      "ms": 42.3
+    },
+    {
+      "name": "FHEVM executor implementation bytecode",
+      "result": "0x8cf7996c5ea0514849153aa1ba886ef9a781fc5becb92415165760c589d6ca66",
+      "ms": 80.2
+    },
+    {
+      "name": "wrapper bytecode",
+      "result": "0x4dd1ec8423d73471628d29a7581964d9133e1b2ba7922f242d2a7466fc61af83",
+      "ms": 47.3
+    },
+    {
+      "name": "wrapper EIP-1967 implementation",
+      "result": "0xc2200ccdB8900A7678F0223528536332c2496795",
+      "ms": 41.8
+    },
+    {
+      "name": "wrapper implementation bytecode",
+      "result": "0x6d98842582269352d60edda8eb3537701b4efbbfcbbab4b4081e454d0a1908be",
+      "ms": 91.5
+    },
+    {
+      "name": "ACL bytecode",
+      "result": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6",
+      "ms": 40.5
+    },
+    {
+      "name": "ACL EIP-1967 implementation",
+      "result": "0x6F0148BFe0c2591cbA9B2A4629CB478821Ee9165",
+      "ms": 42
+    },
+    {
+      "name": "ACL implementation bytecode",
+      "result": "0x9353f86620bc1dc0a51bd0b9313d11646eca941da54c13628ccef4a751691559",
+      "ms": 63.9
+    },
+    {
+      "name": "local-only book bytecode",
+      "result": null,
+      "ms": 43.2
+    },
+    {
+      "name": "one-receipt input handle",
+      "result": "0x7d16af28ac5f7d8b7271f62b0c9e83b0617b96eb9e0000000000000000610500",
+      "ms": 47.8
+    },
+    {
+      "name": "batch 0 input 0",
+      "result": "0x09d69eb596a0bb1ae4dab4d421c75fece171b1508a0000000000000000610500",
+      "ms": 44.8
+    },
+    {
+      "name": "batch 0 input 1",
+      "result": "0x275a190b0de1394cd051b5562aabb145ad45a2eb740100000000000000610500",
+      "ms": 49.8
+    },
+    {
+      "name": "batch 0 input 2",
+      "result": "0xc77c17857732f57dd7ace2485415166ad0db2834cc0200000000000000610500",
+      "ms": 48
+    },
+    {
+      "name": "batch 0 input 3",
+      "result": "0x97bbe2cbe34c43c23aa626e60dfa1948feddf570650300000000000000610500",
+      "ms": 58.6
+    },
+    {
+      "name": "batch 0 input 4",
+      "result": "0xf85cdc9d724ff68c32d8636a635fa0de9496c4272b0400000000000000610500",
+      "ms": 48.2
+    },
+    {
+      "name": "batch 0 input 5",
+      "result": "0x1f895266738070e97600a696fb47a0ecc7c1164db40500000000000000610500",
+      "ms": 42.6
+    },
+    {
+      "name": "batch 0 input 6",
+      "result": "0x334dcb893ae97ff50998b8190b485e76b5909849550600000000000000610500",
+      "ms": 45.3
+    },
+    {
+      "name": "batch 0 input 7",
+      "result": "0xe8f3d92e51cfbec9fff3df798847186bd2f57e960a0700000000000000610500",
+      "ms": 41.6
+    },
+    {
+      "name": "batch 0 input 8",
+      "result": "0xe3f5156f6712074bdbc7cbdd45d0312123f5c6b0e90800000000000000610500",
+      "ms": 44.4
+    },
+    {
+      "name": "batch 0 input 9",
+      "result": "0x1056ea03439c61fc100757dd4ce8a040750ddff1180900000000000000610500",
+      "ms": 57.3
+    },
+    {
+      "name": "batch 0 input 10",
+      "result": "0x80a4f8b0da97228bf6697255201e9906dd06f10d350a00000000000000610500",
+      "ms": 45.7
+    },
+    {
+      "name": "batch 0 input 11",
+      "result": "0xe7d721f3ce8bb2ba8a9d83c534df76fde39e40221b0b00000000000000610500",
+      "ms": 53.3
+    },
+    {
+      "name": "batch 0 input 12",
+      "result": "0x97322802cbd82aa4e23afcba0c2826634ffe2ca1880c00000000000000610500",
+      "ms": 41.7
+    },
+    {
+      "name": "batch 0 input 13",
+      "result": "0x0b00a187219029e574cfaa39b55dd4566122921c970d00000000000000610500",
+      "ms": 55.2
+    },
+    {
+      "name": "batch 0 input 14",
+      "result": "0x638d42da6f198be0bd2ee5413051b3e680b904ed440e00000000000000610500",
+      "ms": 42.5
+    },
+    {
+      "name": "batch 0 input 15",
+      "result": "0x8e82dabbc3626425e7aad197225c7aa9a435d1637f0f00000000000000610500",
+      "ms": 48.7
+    },
+    {
+      "name": "batch 0 input 16",
+      "result": "0x5438c0d4a1e58b04755581400ea030de3f24b4f7c31000000000000000610500",
+      "ms": 46.1
+    },
+    {
+      "name": "batch 0 input 17",
+      "result": "0x55dfc06496c36fb881de06673d415215a687880cc21100000000000000610500",
+      "ms": 47.6
+    },
+    {
+      "name": "batch 0 input 18",
+      "result": "0x48df2a641b84769fe0feb053b2203894342daf806b1200000000000000610500",
+      "ms": 49.8
+    },
+    {
+      "name": "batch 0 input 19",
+      "result": "0x237c5564b4ea430e7ab8cbb01bbcdb0d6953a04e321300000000000000610500",
+      "ms": 44.3
+    },
+    {
+      "name": "batch 1 input 0",
+      "result": "0x0e5c6bcf900f294cc969a8f3a0a6f71cf291dcc7880000000000000000610500",
+      "ms": 46.1
+    },
+    {
+      "name": "batch 1 input 1",
+      "result": "0x29d7ee24e01ae40eed73a40cf2e8c68dfb6acd05210100000000000000610500",
+      "ms": 52.4
+    },
+    {
+      "name": "batch 1 input 2",
+      "result": "0x508e5515aa18ab80ddef33d671011f32dad0cae8170200000000000000610500",
+      "ms": 64.9
+    },
+    {
+      "name": "batch 1 input 3",
+      "result": "0xb3248de161738754afd23c4fcb1977da506e5c64300300000000000000610500",
+      "ms": 44
+    },
+    {
+      "name": "batch 2 input 0",
+      "result": "0xed4b4981441dcd63c2e222a3973cf71d58866597590000000000000000610500",
+      "ms": 45.1
+    },
+    {
+      "name": "batch 2 input 1",
+      "result": "0x85c7abff61aef8cf9441812adfa1d9ac6cb66a24d10100000000000000610500",
+      "ms": 51.5
+    },
+    {
+      "name": "batch 2 input 2",
+      "result": "0x0ead85f8c34e2931eddc76c3190410b1bcd219f8410200000000000000610500",
+      "ms": 46.5
+    },
+    {
+      "name": "batch 3 input 0",
+      "result": "0x0c0812fb08abb913875ac5aee3a5ec8cffd197ea060000000000000000610500",
+      "ms": 48.5
+    },
+    {
+      "name": "batch 3 input 1",
+      "result": "0xa005e93ed919cb8feb1ad29a9a98efe6422cd8240f0100000000000000610500",
+      "ms": 46.4
+    },
+    {
+      "name": "batch 3 input 2",
+      "result": "0x8db017015fe2fec81de7e2b37ed96bae92eee069da0200000000000000610500",
+      "ms": 68.9
+    },
+    {
+      "name": "different synthetic submitting party",
+      "error": "EVM revert",
+      "code": 3,
+      "selector": "0xbf18af43",
+      "ms": 46.9
+    },
+    {
+      "name": "different synthetic target",
+      "error": "EVM revert",
+      "code": 3,
+      "selector": "0xbf18af43",
+      "ms": 43.8
+    },
+    {
+      "name": "public ACL for fork result and designated reviewer",
+      "result": false,
+      "ms": 44.6
+    },
+    {
+      "name": "public ACL for fork result and unrelated wallet",
+      "result": false,
+      "ms": 45.9
+    },
+    {
+      "name": "public operator approval for local book",
+      "result": false,
+      "ms": 63.2
+    }
+  ],
+  "limitations": [
+    "Unsigned public RPC queries. The node may observe public fixture inputs and connection metadata.",
+    "No deployment, persistent writes, signed transactions, ownership proof, or fees. An eth_call response is a simulation at a specified block.",
+    "The from field in a simulation is a synthetic address parameter. It neither asserts control of an account nor creates a contract.",
+    "Input verification does not transfer value, close an invoice round or decrypt an output."
+  ],
+  "blockNumber": 150524499,
+  "blockHash": "0x9e88d112cad4b2a79ddb2dcd633f1f31912f6b1e1f8e4fbb7b6e88907bb9f229",
+  "blockTimestamp": "2026-12-25T11:08:13.000Z",
+  "referenceBlock": "150518514",
+  "scope": "BSC testnet. Registered FHEVM executor input checks using the preexisting synthetic SDK fixture. No input generation.",
+  "contracts": {
+    "executor": "0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+    "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "acl": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36"
+  },
+  "fixtureHashes": {
+    "challenge": "4e812d89f5336b2fe0774fa60168dfcb2b1d8ce55302e501375fdacb11957f72",
+    "round": "a2cab5fc37056a82e4bd7bb92e60047f6aa6ee2e7b139cedccf929ea31453986"
+  },
+  "roundInputsMatched": 30,
+  "expectedReverts": 2,
+  "frozenBlockRechecked": true,
+  "finishedAt": "2026-12-25T11:08:15.825Z"
+}

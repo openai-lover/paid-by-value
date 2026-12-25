@@ -1,5 +1,29 @@
 # Paid by Value
 
+## HackQuest entry fields
+
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
+
+Project — Paid by Value
+
+Prize track — Zama
+
+Codebase URL — https://github.com/openai-lover/paid-by-value
+
+App website URL — https://paid-by-value-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136421031875350578
+
+Video pitch URL — https://paid-by-value-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — Zama
+
+The [HackQuest project](https://www.hackquest.io/ko/projects/Paid-by-Value) received a submission success message for Zama. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
+
+The public Zama executor accepted 31 matching synthetic inputs and rejected two mismatches in read-only calls. The public application deployment and signed decryption are outstanding. [Testnet evidence](../evidence/testnet/README.md).
+
+## Supporting project description
+
 **Track** — Zama
 
 **Tagline** — Nine invoices paid. How much arrived on time?
@@ -38,4 +62,4 @@ KYUMIN KIM, solo. Original contributions include the invoice roster, encrypted s
 
 [Website](https://paid-by-value-kyuminkim.vercel.app/) · [Pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/paid-by-value) · [Verification](https://github.com/openai-lover/paid-by-value/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
+OpenAI tools assisted with implementation and media.

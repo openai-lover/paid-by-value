@@ -12,6 +12,12 @@
 
 The web app replays public examples and a recorded local execution. It asks for no wallet or personal data. The SDK and contract tests are runnable separately. **The fork produced an encrypted handle and two different permission outcomes. No public book deployment or signed user decryption has been verified.**
 
+## What the public testnet verified
+
+At [block 150524499](https://testnet.bscscan.com/block/150524499), Zama’s registered executor returned **31 of 31 expected input handles** in unsigned RPC simulations. Two controls changing only the submitting party or target contract reverted. These checks used public synthetic inputs. The book had no public bytecode, and neither role held public permission for its fork-only decision. The differing permissions shown in the demo belong to the separate local fork.
+
+[Testnet methods and limits](evidence/testnet/README.md) · [Raw RPC observations](evidence/testnet/observed.json) · [Offline checks](tests/public-rpc.test.ts)
+
 ## What changes for a supplier
 
 A new supplier needs to choose whether to continue reviewing payment terms, discuss prepayment or ask for better records. Counting small invoices alone can conceal a large missed payment. Asking every previous supplier for raw invoices reveals prices. The Zama contract combines two tests on encrypted amounts and grants the next supplier access only to their joint outcome. A conventional accounting system may be simpler when everyone already trusts one operator with the raw ledger.
@@ -45,6 +51,7 @@ npm run typecheck
 npm run lint
 npm test
 npm run verify:case
+npm run verify:testnet
 npm run build
 npm run preview -- --host 127.0.0.1
 ```

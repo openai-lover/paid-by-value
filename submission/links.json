@@ -1,6 +1,13 @@
 {
   "codebase": "https://github.com/openai-lover/paid-by-value",
   "app": "https://paid-by-value-kyuminkim.vercel.app/",
-  "xPost": null,
-  "video": "https://paid-by-value-kyuminkim.vercel.app/pitch.mp4"
+  "xPost": "https://x.com/bakincoin/status/2136421031875350578",
+  "video": "https://paid-by-value-kyuminkim.vercel.app/pitch.mp4",
+  "xReplies": [
+    "https://x.com/bakincoin/status/2136421033569919369",
+    "https://x.com/bakincoin/status/2136421035104973272"
+  ],
+  "project": "https://www.hackquest.io/ko/projects/Paid-by-Value",
+  "event": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+  "submissionStatus": "SUBMITTED"
 }

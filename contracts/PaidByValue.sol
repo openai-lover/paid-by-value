@@ -230,8 +230,7 @@ contract PaidByValue is Settlement {
             FHE.allowThis(root.valid);
         } else {
             Total storage root = totals[1];
-            ebool meets =
-                FHE.and(
+            ebool meets = FHE.and(
                 FHE.ge(root.count, uint64(9)), FHE.ge(FHE.mul(root.paid, uint64(10)), FHE.mul(root.due, uint64(9)))
             );
             decision = FHE.select(root.valid, FHE.select(meets, FHE.asEuint8(2), FHE.asEuint8(1)), FHE.asEuint8(0));
