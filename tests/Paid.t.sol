@@ -120,6 +120,9 @@ contract PaidTest is Test {
         book.lock();
         book.open();
         token.setOperator(address(book), uint48(block.timestamp + 110));
+        vm.warp(a.dueAt[0] - 1);
+        vm.expectRevert();
+        book.advance(0);
         vm.warp(a.dueAt[0]);
         for (uint8 i = 0; i < 10; ++i) {
             book.pay(i, a.refs[i], EMPTY, abi.encode(115 + i));
@@ -130,7 +133,16 @@ contract PaidTest is Test {
         vm.expectRevert();
         book.advance(0);
         vm.warp(a.dueAt[0] + 1);
+        vm.expectRevert();
+        book.pay(0, bytes32(uint256(11)), EMPTY, abi.encode(1));
+        vm.expectRevert();
+        book.advance(1);
         for (uint8 j = 0; j < 30; ++j) {
+            assertEq(book.closeIndex(), j);
+            if (j > 0) {
+                vm.expectRevert();
+                book.advance(j - 1);
+            }
             book.advance(j);
         }
         vm.expectRevert();

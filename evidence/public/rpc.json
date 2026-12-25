@@ -1,0 +1,150 @@
+{
+  "name": "paid-by-value",
+  "observedAt": "2026-12-25T10:42:47.615Z",
+  "networkId": 97,
+  "blockNumber": "150518514",
+  "hash": "0xc02fd77382a235ad0f1c9ac8dc3d84ba78f3d556297b6f4a236b0be82e3ecfc1",
+  "method": "getMaxHCUPerTx",
+  "address": "0x7bDfa66E82659de3e47C6bc69E97B82f7142441E",
+  "rpc": "BSC Testnet PublicNode",
+  "node": "v25.9.0",
+  "platform": "darwin arm64",
+  "region": "Undisclosed",
+  "methodology": "One eth_call and ABI check per trial on a preconnected client. 300 ms pause. 5 s timeout without retries. No authentication or signing. Warm percentiles use nearest rank on success. Provider cache possible.",
+  "first": {
+    "ms": 59.7,
+    "ok": true
+  },
+  "warm": {
+    "attempts": 30,
+    "failed": 0,
+    "p50Ms": 46.3,
+    "p95Ms": 58.1
+  },
+  "runs": [
+    {
+      "ms": 59.7,
+      "ok": true
+    },
+    {
+      "ms": 52.5,
+      "ok": true
+    },
+    {
+      "ms": 46.2,
+      "ok": true
+    },
+    {
+      "ms": 58,
+      "ok": true
+    },
+    {
+      "ms": 48,
+      "ok": true
+    },
+    {
+      "ms": 48.7,
+      "ok": true
+    },
+    {
+      "ms": 50,
+      "ok": true
+    },
+    {
+      "ms": 39.4,
+      "ok": true
+    },
+    {
+      "ms": 45.4,
+      "ok": true
+    },
+    {
+      "ms": 62.5,
+      "ok": true
+    },
+    {
+      "ms": 47.9,
+      "ok": true
+    },
+    {
+      "ms": 52.9,
+      "ok": true
+    },
+    {
+      "ms": 55.4,
+      "ok": true
+    },
+    {
+      "ms": 41.9,
+      "ok": true
+    },
+    {
+      "ms": 50.8,
+      "ok": true
+    },
+    {
+      "ms": 43.1,
+      "ok": true
+    },
+    {
+      "ms": 46.3,
+      "ok": true
+    },
+    {
+      "ms": 44.5,
+      "ok": true
+    },
+    {
+      "ms": 45.8,
+      "ok": true
+    },
+    {
+      "ms": 58.1,
+      "ok": true
+    },
+    {
+      "ms": 47.7,
+      "ok": true
+    },
+    {
+      "ms": 44.7,
+      "ok": true
+    },
+    {
+      "ms": 44.8,
+      "ok": true
+    },
+    {
+      "ms": 44,
+      "ok": true
+    },
+    {
+      "ms": 45.5,
+      "ok": true
+    },
+    {
+      "ms": 51.9,
+      "ok": true
+    },
+    {
+      "ms": 44.4,
+      "ok": true
+    },
+    {
+      "ms": 44.3,
+      "ok": true
+    },
+    {
+      "ms": 49.6,
+      "ok": true
+    },
+    {
+      "ms": 51.9,
+      "ok": true
+    },
+    {
+      "ms": 44.2,
+      "ok": true
+    }
+  ]
+}

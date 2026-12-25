@@ -1,0 +1,32 @@
+✔ 97,792 public cases compared with an independent count and fraction (208.153583ms)
+✔ public extremes are both excluded by supplier concentration (0.124875ms)
+✔ 880 vs 920, exact 900 vs 899, count of 8 with 900 received (0.109625ms)
+✔ exactly half is allowed. Over half, missing, disagreements and excess transfers require review (0.174375ms)
+✔ amounts one through the asset cap stay within 64-bit arithmetic (0.096042ms)
+✔ synthetic SDK transport distinguishes ACL failure, cancellation and stale wallet response (1.613042ms)
+✔ CLI rejects misattribution, modified data and unsupported chain, holds incomplete evidence (648.883875ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 833.2085
+[PASS] test_emptyProofRejected() (gas: 917472)
+[PASS] test_fullRound() (gas: 23133214)
+  Designated reviewer: 0x0000000000000000000000000000000000411700
+  Unrelated wallet: 0x0000000000000000000000000000000000411701
+[PASS] test_fundedRequest() (gas: 1568898)
+[PASS] test_notOperator() (gas: 1071368)
+[PASS] test_roster() (gas: 5294058)
+[PASS] test_zeroRequest() (gas: 1568930)
+[PASS] test_sdkReceipt() (gas: 2445106)
+[PASS] test_sdkRound() (gas: 28241071)
+  SDK round final handle: 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200
+  Contract: 0x85a1a12ebd8F7D4039034885Fc0B507FC0d47FC1
+  Designated reviewer: 0x0000000000000000000000000000000000411700
+  Unrelated wallet: 0x0000000000000000000000000000000000411701
+Ran 2 test suites in 128.30ms (59.79ms CPU time): 8 tests passed, 0 failed, 0 skipped (8 total tests)
+verified — pinned local EVM execution only. Public transactions inconclusive.
+9e1ea53b02e69abf6272c8cdfa27e9ad5d66d19fce70299cf20bf0bace327c45  dist/index.html

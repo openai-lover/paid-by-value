@@ -13,6 +13,8 @@ test('CLI rejects misattribution, modified data and unsupported chain, holds inc
   return spawnSync(process.execPath,['--import','tsx','scripts/verify.ts',file],{encoding:'utf8'}).status
  }
  try{
+  writeFileSync(file,'{')
+  assert.equal(spawnSync(process.execPath,['--import','tsx','scripts/verify.ts',file],{encoding:'utf8'}).status,1)
   let d=load();d.environment='mainnet';assert.equal(run(d),1)
   d=load();d.cases.shift();assert.equal(run(d),2)
   d=load();d.cases[0].id=d.cases[1].id;assert.equal(run(d),1)
