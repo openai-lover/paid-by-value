@@ -1,0 +1,96 @@
+{
+  "caseId": "bsc97-local-150518514-pbv-v1",
+  "snapshotUtc": "2026-12-25T10:23:17.098Z",
+  "assembledAt": "2026-12-25T10:44:53.235483+00:00",
+  "sourceCommit": "fe823b293c79f3c141eb4d0be93126b01943b4ed",
+  "clientSourceCommit": "d6ab795ee37aa38fb287dddbc6f04fa56104c6b2",
+  "environment": "macOS arm64, local Foundry fork of BSC testnet state",
+  "chainId": 97,
+  "block": "150518514",
+  "blockHash": "0xc02fd77382a235ad0f1c9ac8dc3d84ba78f3d556297b6f4a236b0be82e3ecfc1",
+  "publicTransactions": [],
+  "versions": {
+    "@foundry-rs/forge": "1.7.1",
+    "viem": "2.58.15",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "@fhevm/solidity": "0.11.1",
+    "@zama-fhe/sdk": "3.10.0",
+    "@openzeppelin/confidential-contracts": "0.5.3",
+    "node": "25.9.0",
+    "solc": "0.8.26",
+    "npm": "11.12.1"
+  },
+  "measurements": {
+    "publicRpc": "getMaxHCUPerTx",
+    "publicRpcUtc": "2026-12-25T10:42:47.615Z",
+    "firstReadMs": {
+      "ms": 59.7,
+      "ok": true
+    },
+    "warmReadMs": {
+      "attempts": 30,
+      "failed": 0,
+      "p50Ms": 46.3,
+      "p95Ms": 58.1
+    },
+    "browser": "Google Chrome 159.0.8154.113",
+    "clickAttempted": 30,
+    "clickSuccess": 30,
+    "clickMedianMs": 31.7,
+    "clickP95Ms": 33,
+    "localBrowserReport": "../browser/report.json"
+  },
+  "reproduce": [
+    "npm ci",
+    "npm run typecheck",
+    "npm run lint",
+    "npm test",
+    "npm run verify:case",
+    "npm run verify:fork",
+    "npm run build"
+  ],
+  "limitations": [
+    "Synthetic roles and balances",
+    "Local execution uses simulated senders and time",
+    "No public deployment of the project contracts or signed transaction receipts",
+    "No human study or physical phone measurement",
+    "Historical read latencies can include caching",
+    "Block timestamp boundary risk remains. Forge warns about timestamp comparisons.",
+    "No independent sealed ledger or plaintext validation of the encrypted outcome",
+    "Historical getBlockMeter entry in chain.json decodes block number only. Refer to meter.json."
+  ],
+  "synthetic": "Three arithmetic fixtures and a separate SDK round with public synthetic inputs. Ten invoice slots, one buyer and three supplier addresses.",
+  "sdk": "sdk.json and round.json contain wall times of public SDK work including relayer communication. 1 standalone and 4 batch calls.",
+  "operation": "Receipt, registration, agreement, ten encrypted-return transfers, 30 close steps and local ACL checks",
+  "localBook": "0x85a1a12ebd8F7D4039034885Fc0B507FC0d47FC1",
+  "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "permissionCheck": {
+    "handle": "0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200",
+    "reviewerAllowed": "0x0000000000000000000000000000000000411700",
+    "outsiderDenied": "0x0000000000000000000000000000000000411701",
+    "userDecryption": "inconclusive",
+    "decryptedDecision": null
+  },
+  "localTests": {
+    "typescript": 7,
+    "fork": 8,
+    "failures": 0,
+    "model": 97792,
+    "met": 110,
+    "below": 97682
+  },
+  "sha256": {
+    "fixtures/challenge.json": "4e812d89f5336b2fe0774fa60168dfcb2b1d8ce55302e501375fdacb11957f72",
+    "fixtures/public.json": "172d2dda392aad6d75e45e02ba9abc89480d52683a3b086965b86c5512cb5007",
+    "fixtures/round.json": "a2cab5fc37056a82e4bd7bb92e60047f6aa6ee2e7b139cedccf929ea31453986",
+    "evidence/public/chain.json": "a51399db7c4e92158332774f7cfff3612b6f0233685c85af4b28a3f6591137ae",
+    "evidence/public/contrast.json": "507f8285e95c6e33369512388f39515bd44d4e517132dcee65e375c5a417e8a4",
+    "evidence/public/fork.txt": "6ad4bb45315bc43ba5ccd507c99086fb0874b29917a9c107932c14ad641f934b",
+    "evidence/public/meter.json": "b9fc21fb8232df89dd018374ee8238a10d377a4483a93f7b3dc91afa92ea0d26",
+    "evidence/public/recheck.txt": "5811c7f4678717ddbbaa311e98574304353f0620722b1c8f47c172cfbcb7e75f",
+    "evidence/public/round.json": "d7f1aa32969f6a4428a8b86d52017a89678509e5bdeaa7fc3a975f701bee6b84",
+    "evidence/public/rpc.json": "e1986c4e4dc5e437cc977f89a57f809ca55ab1cdd0bf385562379f8a30626822",
+    "evidence/public/sdk.json": "9172593d7c1e6f76697593cc2929523f49647c76f3a635efd25e0d5ac643535b"
+  }
+}

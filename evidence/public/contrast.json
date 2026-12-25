@@ -1,0 +1,15 @@
+{
+  "method": "WCAG relative luminance from authored sRGB foreground and background. Solid color pairs only. A spot check does not resolve all automated unknowns.",
+  "checks": [
+    {
+      "foreground": "#1647d2",
+      "background": "#eef3ff",
+      "ratio": 6.59
+    },
+    {
+      "foreground": "#975000",
+      "background": "#fff2de",
+      "ratio": 5.49
+    }
+  ]
+}

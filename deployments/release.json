@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "a0ef691529cbe9d7f21e002bf33cc7d542bb79f5",
+  "repository": "https://github.com/openai-lover/paid-by-value",
+  "website": "https://paid-by-value-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:45:55.515000+00:00",
+  "deploymentId": "dpl_3GWiA7cTzXSUmkQco9pURBifEUkj",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "paid-by-value",
+    "url": "https://paid-by-value-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:46:18.654Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": null,
+        "title": "Paid by Value · Supplier review",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Paid by Value Supplier review Inspect evidence Would you offer the same terms? Public example · synthetic Invoices 1–10 Blue means paid on time. Amber means unpaid. Buyer A 9 / 10 paid in full 1 ✓ 2 ✓ 3 ✓ 4 ✓ 5 ✓ 6 ✓ 7 ✓ 8 ✓ 9 ✓ 10 – ? Value paid Buyer B 9 / 10 paid in full 1 ✓ 2 ✓ 3 ✓ 4 ✓ 5 ✓ 6 ✓ 7 ✓ 8 ✓ 9 ✓ 10 – ? Value paid Both paid invoices 1 through 9. How much money actually arrived? Compare payment records Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next supplier’s terms review. Only registered invoices count. Addresses and timing can remain public.",
+        "overflowAt": [],
+        "middle": "Paid by Value Supplier review Inspect evidence Would you offer the same terms? Pinned fork · BSC 97 · synthetic inputs One encrypted decision. 10 invoices · 3 suppliers · cUSDCMock Final result 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200 Designated supplier …411700 Access check pending Encrypted amounts stay inside the contract. Unrelated wallet …411701 Access check pending Encrypted amounts stay inside the contract. On-fork access check only. Signed decryption is pending. Neither account gets a running total. Pause Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit",
+        "final": "Paid by Value Supplier review Inspect evidence Would you offer the same terms? Pinned fork · BSC 97 · synthetic inputs One encrypted decision. 10 invoices · 3 suppliers · cUSDCMock Final result 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200 Designated supplier …411700 Read permission granted Same handle · 0xf1dfd64…610200 Unrelated wallet …411701 Read permission denied Same handle · 0xf1dfd64…610200 On-fork access check only. Signed decryption is pending. Neither account gets a running total. Replay Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next suppli",
+        "changed": true,
+        "evidence": "Close What ran on the fork? Local execution on BSC testnet state at block 150518514. Test balances and amounts are synthetic. The book was created on this fork only. 1. Agree on ten invoices Three suppliers and one buyer submitted separate Zama SDK inputs. The contract matched their amounts before payment. Unpaid invoices stay in the denominator. Official cUSDCMock 0xbD875FBC6048461f703691793049Da082CeF9e78 SDK input proof 230 bytes · 9.08 seconds · one separate sample 2. Use the token’s actual return actual = TOKEN.confidentialTransferFrom(buyer, vendor, cap) valid = FHE.le(actual, cap) received = FHE.select(valid, actual, FHE.asEuint64(0)) Only confirmed returns up to the remaining balance add value. Code excerpt simplified. Thirty closing steps produced one encrypted result on the fork. 3. Check access to the same handle 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200 Contract and designated supplier allowed. Unrelated wallet excluded. User-signed decryption and live deployment are pending. Reproduce the tests",
+        "evidenceOpened": true,
+        "fault": "Paid by Value Supplier review Inspect evidence Would you offer the same terms? Fault injection Decryption evidence missing. Local failure test Decision unavailable A cancelled signature or a relayer timeout cannot prove permission was denied. Check the existing result handle before retrying. Never repeat a payment. No decision is shown. The original fork record is unchanged. Replay Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next supplier’s terms review. Only registered invoices count. Addresses and timing can remain public.",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:46:20.964Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": null,
+        "title": "Paid by Value · Supplier review",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Paid by Value Inspect evidence Would you offer the same terms? Public example · synthetic Blue means paid on time. Amber means unpaid. Buyer A9 / 10 1 ✓ 2 ✓ 3 ✓ 4 ✓ 5 ✓ 6 ✓ 7 ✓ 8 ✓ 9 ✓ 10 – ? Value paid Buyer B9 / 10 1 ✓ 2 ✓ 3 ✓ 4 ✓ 5 ✓ 6 ✓ 7 ✓ 8 ✓ 9 ✓ 10 – ? Value paid Both paid invoices 1 through 9. How much money actually arrived? Compare payment records Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next supplier’s terms review. Only registered invoices count. Addresses and timing can remain public.",
+        "overflowAt": [],
+        "middle": "Paid by Value Inspect evidence Would you offer the same terms? Pinned fork · BSC 97 · synthetic inputs One encrypted decision. 10 invoices · 3 suppliers · cUSDCMock Final result 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200 Designated supplier …411700 Access check pending Encrypted amounts stay inside the contract. Unrelated wallet …411701 Access check pending Encrypted amounts stay inside the contract. On-fork access check only. Signed decryption is pending. Neither account gets a running total. Pause Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next su",
+        "final": "Paid by Value Inspect evidence Would you offer the same terms? Pinned fork · BSC 97 · synthetic inputs One encrypted decision. 10 invoices · 3 suppliers · cUSDCMock Final result 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200 Designated supplier …411700 Read permission granted Same handle · 0xf1dfd64…610200 Unrelated wallet …411701 Read permission denied Same handle · 0xf1dfd64…610200 On-fork access check only. Signed decryption is pending. Neither account gets a running total. Replay Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next supplier’s terms revie",
+        "changed": true,
+        "evidence": "Close What ran on the fork? Local execution on BSC testnet state at block 150518514. Test balances and amounts are synthetic. The book was created on this fork only. 1. Agree on ten invoices Three suppliers and one buyer submitted separate Zama SDK inputs. The contract matched their amounts before payment. Unpaid invoices stay in the denominator. Official cUSDCMock 0xbD875FBC6048461f703691793049Da082CeF9e78 SDK input proof 230 bytes · 9.08 seconds · one separate sample 2. Use the token’s actual return actual = TOKEN.confidentialTransferFrom(buyer, vendor, cap) valid = FHE.le(actual, cap) received = FHE.select(valid, actual, FHE.asEuint64(0)) Only confirmed returns up to the remaining balance add value. Code excerpt simplified. Thirty closing steps produced one encrypted result on the fork. 3. Check access to the same handle 0xf1dfd64421a9fd9da175931c99ec14425dcdd35883ff00000000000000610200 Contract and designated supplier allowed. Unrelated wallet excluded. User-signed decryption and live deployment are pending. Reproduce the tests",
+        "evidenceOpened": true,
+        "fault": "Paid by Value Inspect evidence Would you offer the same terms? Fault injection Decryption evidence missing. Local failure test Decision unavailable A cancelled signature or a relayer timeout cannot prove permission was denied. Check the existing result handle before retrying. Never repeat a payment. No decision is shown. The original fork record is unchanged. Replay Next step Restart Test missing evidence Explore the decision Public invoices Access check Change one unit For the next supplier’s terms review. Only registered invoices count. Addresses and timing can remain public.",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://paid-by-value-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:46:21.830Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 7864472,
+      "expectedDuration": 180,
+      "localSha256": "17071c091fe7ed704502576e6caf60a0dcbbe3c09e6ddafe3d2df3619c6aaf2b",
+      "remoteSha256": "17071c091fe7ed704502576e6caf60a0dcbbe3c09e6ddafe3d2df3619c6aaf2b",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 180,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 180,
+      "played": [
+        0,
+        180
+      ],
+      "decoded": 5400,
+      "dropped": 3856,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}

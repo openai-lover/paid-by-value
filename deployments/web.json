@@ -1,0 +1,67 @@
+{
+  "app": "https://paid-by-value-kyuminkim.vercel.app/",
+  "repository": "https://github.com/openai-lover/paid-by-value",
+  "clientSourceCommit": "d6ab795ee37aa38fb287dddbc6f04fa56104c6b2",
+  "chainWrite": false,
+  "client": "Read-only replay. Static Vite build.",
+  "build": "npm ci && npm run build",
+  "output": "dist",
+  "recordedAt": "2026-12-25T10:37:46.451Z",
+  "sha256Index": "9e1ea53b02e69abf6272c8cdfa27e9ad5d66d19fce70299cf20bf0bace327c45",
+  "sha256LocalAssets": "21b8dc95bbb42692cc3703b33a8128f28c4105f7a6fb6825666da981a19c572a",
+  "hashScope": "Clean local checkout. Digest of JSON sorted relative path and SHA-256 pairs. Excludes separately published media. No remote identity inference.",
+  "localAssets": [
+    [
+      "assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2",
+      "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    ],
+    [
+      "assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff",
+      "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6"
+    ],
+    [
+      "assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2",
+      "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e"
+    ],
+    [
+      "assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff",
+      "828907bfd14855c880789878bd2b38ffd284a6c27c8b80f6069900f70dae3901"
+    ],
+    [
+      "assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2",
+      "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203"
+    ],
+    [
+      "assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff",
+      "8d2c7b2eca91869d447851a9c8bd07edf629b26025eacb882291e03b384b4e35"
+    ],
+    [
+      "assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff",
+      "7861a349af1e925a80d56547c2c9e0b1e9f6a9002a9a6867351da2f05122ad21"
+    ],
+    [
+      "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2",
+      "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f"
+    ],
+    [
+      "assets/index-BWpgMxTR.css",
+      "efc3fc704e98e8fd0eaae399ba42eb7231b83124fdb8d85faa0825828351a8f8"
+    ],
+    [
+      "assets/index-LxnxquI7.js",
+      "f177d2118019bbdefe0dc5befd71adb0dd03d7d4086246619278c494253cccb7"
+    ],
+    [
+      "ibm-plex-mono-license.txt",
+      "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    ],
+    [
+      "ibm-plex-sans-license.txt",
+      "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd"
+    ],
+    [
+      "index.html",
+      "9e1ea53b02e69abf6272c8cdfa27e9ad5d66d19fce70299cf20bf0bace327c45"
+    ]
+  ]
+}
