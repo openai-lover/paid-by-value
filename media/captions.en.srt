@@ -1,0 +1,178 @@
+1
+00:00:00,000 --> 00:00:04,000
+Each buyer paid nine of ten bills on time.
+
+2
+00:00:04,000 --> 00:00:08,000
+One covered nine percent of the
+value. The other covered ninety-nine.
+
+3
+00:00:08,000 --> 00:00:13,000
+Those public examples were extreme.
+This is a different record.
+
+4
+00:00:13,000 --> 00:00:18,000
+We ran encrypted contracts
+on a local BNB testnet fork.
+
+5
+00:00:18,000 --> 00:00:23,000
+Both accounts ask about the
+same encrypted result handle.
+
+6
+00:00:23,000 --> 00:00:28,000
+The designated supplier has permission.
+The unrelated wallet does not.
+
+7
+00:00:28,000 --> 00:00:33,000
+We checked permissions. Signed
+decryption is still pending.
+
+8
+00:00:33,000 --> 00:00:39,000
+In this public example, nine
+invoices were paid in full.
+
+9
+00:00:39,000 --> 00:00:45,000
+A single unit changes whether
+the buyer clears both thresholds.
+
+10
+00:00:45,000 --> 00:00:50,000
+Suppose I am about to
+ship goods on credit.
+
+11
+00:00:50,000 --> 00:00:55,000
+I want a payment check. My competitors
+want to protect their prices.
+
+12
+00:00:55,000 --> 00:01:00,000
+Three suppliers register ten invoices.
+The buyer confirms each amount.
+
+13
+00:01:00,000 --> 00:01:05,000
+The roster closes before payment.
+Unpaid invoices stay in the total.
+
+14
+00:01:05,000 --> 00:01:10,000
+We used the official confidential
+test token with synthetic balances.
+
+15
+00:01:10,000 --> 00:01:15,000
+The contract caps each payment
+request at the outstanding amount.
+
+16
+00:01:15,000 --> 00:01:20,000
+The token returns a handle for
+the amount actually transferred.
+
+17
+00:01:20,000 --> 00:01:25,000
+The contract uses that encrypted
+return in its next calculation.
+
+18
+00:01:25,000 --> 00:01:30,000
+Here is the rule, illustrated with
+a separate public calculation.
+
+19
+00:01:30,000 --> 00:01:35,000
+At least nine invoices must be
+paid in full by their deadlines.
+
+20
+00:01:35,000 --> 00:01:40,000
+At least ninety percent of the
+total value must arrive on time.
+
+21
+00:01:40,000 --> 00:01:45,000
+Partial receipts increase value
+without adding a completed invoice.
+
+22
+00:01:45,000 --> 00:01:50,000
+Disputes or excessive concentration
+send the record for review.
+
+23
+00:01:50,000 --> 00:01:55,000
+Now compare the final handle
+from the local encrypted run.
+
+24
+00:01:55,000 --> 00:02:00,000
+Zama computes one decision without
+sharing the running totals.
+
+25
+00:02:00,000 --> 00:02:05,000
+The contract grants the next
+supplier access to that result.
+
+26
+00:02:05,000 --> 00:02:10,000
+No public deployment or signed
+reading is claimed here.
+
+27
+00:02:10,000 --> 00:02:15,000
+A missing signature could mean
+the user cancelled the request.
+
+28
+00:02:15,000 --> 00:02:20,000
+Check the same handle again.
+Never repeat a payment to recover.
+
+29
+00:02:20,000 --> 00:02:25,000
+Both of these synthetic records
+rely on one very large invoice.
+
+30
+00:02:25,000 --> 00:02:30,000
+They would trigger review under
+the supplier concentration rule.
+
+31
+00:02:30,000 --> 00:02:35,000
+Trusted accounting is simpler if
+everyone can share their books.
+
+32
+00:02:35,000 --> 00:02:40,000
+This check covers registered
+invoices. Other debts can go unseen.
+
+33
+00:02:40,000 --> 00:02:45,000
+A supplier can continue reviewing
+terms or discuss prepayment.
+
+34
+00:02:45,000 --> 00:02:50,000
+The result informs a conversation.
+People still decide the terms.
+
+35
+00:02:50,000 --> 00:02:55,000
+Transaction times and addresses
+can remain visible on the network.
+
+36
+00:02:55,000 --> 00:03:00,000
+Try the public examples and inspect
+the encrypted fork evidence.
