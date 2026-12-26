@@ -50,19 +50,19 @@
   ],
   "captions": [
     [
-      0,
-      4,
-      "Each buyer paid nine of ten bills on time."
+      0.2,
+      4.5,
+      "Both buyers paid nine out of ten invoices."
     ],
     [
-      4,
-      8,
-      "One covered nine percent of the value. The other covered ninety-nine."
+      4.7,
+      8.6,
+      "One paid eight ninety-nine. The other paid nine hundred."
     ],
     [
-      8,
-      13,
-      "Those public examples were extreme. This is a different record."
+      9,
+      12.5,
+      "One unit changes the result in this public example."
     ],
     [
       13,
@@ -190,14 +190,14 @@
       "Check the same handle again. Never repeat a payment to recover."
     ],
     [
-      140,
-      145,
-      "Both of these synthetic records rely on one very large invoice."
+      140.4,
+      145.3,
+      "Now check a sample encrypted input on BNB testnet."
     ],
     [
-      145,
+      145.5,
       150,
-      "They would trigger review under the supplier concentration rule."
+      "Change the sender or contract and the executor rejects it."
     ],
     [
       150,
@@ -230,14 +230,12 @@
       "Try the public examples and inspect the encrypted fork evidence."
     ]
   ],
-  "thumb": 23,
+  "thumb": 145,
   "checks": [
-    3,
-    20,
-    41,
-    57,
-    95,
-    134,
+    2,
+    137,
+    145,
+    154,
     179
   ],
   "viewport": [
@@ -245,5 +243,10 @@
     720
   ],
   "replayHz": 2,
-  "website": "paid-by-value-kyuminkim.vercel.app"
+  "website": "paid-by-value-kyuminkim.vercel.app",
+  "verification": [
+    139.7,
+    150,
+    "Two rejected changes"
+  ]
 }

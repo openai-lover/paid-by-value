@@ -1,0 +1,24 @@
+{
+  "scope": "Public synthetic SDK proof via unsigned RPC only. No transaction or decryption.",
+  "endpoint": "https://bsc-testnet-rpc.publicnode.com",
+  "chain": 97,
+  "executor": "0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+  "fixture": "fixtures/challenge.json",
+  "callsPerCheck": 6,
+  "chromeLocalBuild": [
+    {"viewport": [1440,720], "block": 150669503, "ms": 370, "handleMatched": true, "senderReverted": true, "targetReverted": true, "hashRechecked": true},
+    {"viewport": [390,844], "block": 150669506, "ms": 309, "handleMatched": true, "senderReverted": true, "targetReverted": true, "hashRechecked": true}
+  ],
+  "independentNodeRun": {
+    "command": "node --import tsx scripts/public-input.mjs",
+    "started": "2026-12-26T05:18:15.803Z",
+    "block": 150669583,
+    "blockHashBefore": "0x7102f5620a65c652e7bb5f922718891cadce80990caaa894d675008b9a7730f9",
+    "selector": "0x08bf832a",
+    "returnedHandle": "0x7d16af28ac5f7d8b7271f62b0c9e83b0617b96eb9e0000000000000000610500",
+    "changedSenderRevert": "0xbf18af43",
+    "changedTargetRevert": "0xbf18af43",
+    "blockHashAfter": "0x7102f5620a65c652e7bb5f922718891cadce80990caaa894d675008b9a7730f9",
+    "ms": 385
+  }
+}

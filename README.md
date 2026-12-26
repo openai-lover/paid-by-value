@@ -1,16 +1,43 @@
 # Paid by Value
 
+## Judge walkthrough · 26 December 2026
+
+Compare the same ten bills with a different one left unpaid. Both buyers pay nine, but 899 falls short and 900 qualifies. The arithmetic is public and synthetic. Check Zama testnet verifies an encrypted test input and two rejected changes. The book runs on a fork. Public deployment and signed decryption remain open.
+
+[Open the interactive check](https://paid-by-value-kyuminkim.vercel.app/) · [Watch the new pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
 [Interactive demo](https://paid-by-value-kyuminkim.vercel.app/) · [English pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/paid-by-value/blob/a0ef691529cbe9d7f21e002bf33cc7d542bb79f5/contracts/PaidByValue.sol) · [Release checks](deployments/release.json)
 
 **Nine invoices paid. How much arrived on time?**
 
 [Review the records](https://paid-by-value-kyuminkim.vercel.app/) · [English pitch script](media/script.en.md) · [Video status](submission/links.json) · [Zama settlement code](https://github.com/openai-lover/paid-by-value/blob/d6ab795ee37aa38fb287dddbc6f04fa56104c6b2/contracts/PaidByValue.sol#L37-L48)
 
-1. Select **Compare payment records**. Both buyers paid nine invoices. Moving a single invoice changes the share received from 9% to 99%.
+1. Select **Compare payment records**. Both buyers paid nine invoices. On the same 1,000-unit book, missing invoice 1 leaves 899 received. Missing invoice 4 leaves exactly 900.
 2. Open **Inspect evidence** to see a separate ten-invoice round executed on a fork of BNB Smart Chain testnet.
 3. Compare the two permission checks on one result under **Access check**. Try **Change one unit** to see an exact cutoff, then **Test missing evidence**.
 
-The web app replays public examples and a recorded local execution. It asks for no wallet or personal data. The SDK and contract tests are runnable separately. **The fork produced an encrypted handle and two different permission outcomes. No public book deployment or signed user decryption has been verified.**
+The web app combines public arithmetic, a recorded fork and an optional fresh Zama testnet read. It asks for no wallet or personal data. The SDK and contract tests are runnable separately. **The fork produced an encrypted handle and two different permission outcomes. No public book deployment or signed user decryption has been verified.**
+
+## Check one input in the browser
+
+Select **Check Zama testnet** for an independent, unsigned check of a
+[public SDK sample](fixtures/challenge.json). The browser contacts PublicNode
+only on request. The node can observe the fixture and normal connection
+metadata. There is no wallet request. The [reader](src/executor.ts) checks
+chain 97 and pins a block, calls Zama’s executor three times and checks the
+same block hash again. The original handle must match, and changing only
+the submitting party or only the simulated contract must revert with the
+previously observed selector. A missing or unexpected response leaves the
+check inconclusive. No archived response is substituted.
+
+[Three measured checks](evidence/testnet/browser-input.json) on 26 December
+used blocks 150669503 and 150669506 in Chrome and 150669583 in Node. Run
+`node --import tsx scripts/public-input.mjs` to check a fresh block. The
+six-request interval includes transport and ABI work. It measures no
+settlement, mining or decryption time. The 899 and 900 amounts are a
+**separate local calculation**. Neither was decrypted on the testnet.
+Offline [control tests](tests/executor.test.ts) also cover a wrong chain,
+changed block, wrong handle and unexpected revert.
 
 ## What the public testnet verified
 
@@ -22,7 +49,7 @@ At [block 150524499](https://testnet.bscscan.com/block/150524499), Zama’s regi
 
 A new supplier needs to choose whether to continue reviewing payment terms, discuss prepayment or ask for better records. Counting small invoices alone can conceal a large missed payment. Asking every previous supplier for raw invoices reveals prices. The Zama contract combines two tests on encrypted amounts and grants the next supplier access only to their joint outcome. A conventional accounting system may be simpler when everyone already trusts one operator with the raw ledger.
 
-The web example is intentionally extreme. One supplier accounts for more than half of the value in **both** cases, so neither supports a decision. For a less concentrated example, pay nine invoices of 90 each. A partial receipt of 90 on the last 190 brings the total to 900 of 1,000. With 89 it reaches 899 and misses. Eight complete invoices and 900 received also miss. These are public integer examples, independent of the SDK run.
+The two cases have the same invoice amounts and suppliers. Invoice 1 is 101, invoice 10 is 99 and all others are 100. Supplier totals are 400, 300 and 300. Missing invoice 1 or 4 changes the on-time amount while keeping the count, book and supplier fixed. **Change one unit** shows a separate partial-payment calculation. Pay nine invoices of 90 each. A partial receipt of 90 on the last 190 brings the total to 900 of 1,000. With 89 it reaches 899 and misses. Eight complete invoices and 900 received also miss. These are public integer examples, independent of the SDK run.
 
 ## What the contract checks
 

@@ -1,16 +1,16 @@
 1
-00:00:00,000 --> 00:00:04,000
-Each buyer paid nine of ten bills on time.
+00:00:00,200 --> 00:00:04,500
+Both buyers paid nine out of ten invoices.
 
 2
-00:00:04,000 --> 00:00:08,000
-One covered nine percent of the
-value. The other covered ninety-nine.
+00:00:04,700 --> 00:00:08,600
+One paid eight ninety-nine.
+The other paid nine hundred.
 
 3
-00:00:08,000 --> 00:00:13,000
-Those public examples were extreme.
-This is a different record.
+00:00:09,000 --> 00:00:12,500
+One unit changes the result
+in this public example.
 
 4
 00:00:13,000 --> 00:00:18,000
@@ -138,14 +138,14 @@ Check the same handle again.
 Never repeat a payment to recover.
 
 29
-00:02:20,000 --> 00:02:25,000
-Both of these synthetic records
-rely on one very large invoice.
+00:02:20,400 --> 00:02:25,300
+Now check a sample encrypted
+input on BNB testnet.
 
 30
-00:02:25,000 --> 00:02:30,000
-They would trigger review under
-the supplier concentration rule.
+00:02:25,500 --> 00:02:30,000
+Change the sender or contract
+and the executor rejects it.
 
 31
 00:02:30,000 --> 00:02:35,000

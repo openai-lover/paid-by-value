@@ -1,10 +1,10 @@
 # Paid by Value | Nine bills paid. How much arrived?
 
-00:00:00  Each buyer paid nine of ten bills on time.
+00:00:00  Both buyers paid nine out of ten invoices.
 
-00:00:04  One covered nine percent of the value. The other covered ninety-nine.
+00:00:04  One paid eight ninety-nine. The other paid nine hundred.
 
-00:00:08  Those public examples were extreme. This is a different record.
+00:00:09  One unit changes the result in this public example.
 
 00:00:13  We ran encrypted contracts on a local BNB testnet fork.
 
@@ -56,9 +56,9 @@
 
 00:02:15  Check the same handle again. Never repeat a payment to recover.
 
-00:02:20  Both of these synthetic records rely on one very large invoice.
+00:02:20  Now check a sample encrypted input on BNB testnet.
 
-00:02:25  They would trigger review under the supplier concentration rule.
+00:02:25  Change the sender or contract and the executor rejects it.
 
 00:02:30  Trusted accounting is simpler if everyone can share their books.
 

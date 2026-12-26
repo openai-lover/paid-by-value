@@ -1,5 +1,13 @@
 # Paid by Value
 
+## Judge walkthrough · 26 December 2026
+
+Compare the same ten bills with a different one left unpaid. Both buyers pay nine, but 899 falls short and 900 qualifies. The arithmetic is public and synthetic. Check Zama testnet verifies an encrypted test input and two rejected changes. The book runs on a fork. Public deployment and signed decryption remain open.
+
+[Open the interactive check](https://paid-by-value-kyuminkim.vercel.app/) · [Watch the new pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
+
+## Previous submission record
+
 ## HackQuest entry fields
 
 BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC

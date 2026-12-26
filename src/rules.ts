@@ -20,3 +20,12 @@ export const example=(b:boolean)=>Array.from({length:10},(_,i)=>{
 export const boundary=(partial:bigint,mask=511)=>Array.from({length:10},(_,i)=>({vendor:i%3,due:i===9?190n:90n,received:i===9?partial:(mask>>i)&1?90n:0n}))
 export const action=['Request better records','Discuss prepayment','Continue terms review']
 export const label=['Review required','Below threshold','Criteria met']
+
+// Keep obligations, supplier assignment, concentration and invoice count fixed.
+// The one missed invoice belongs to supplier 0 in both counterfactuals.
+export function identicalBook(missed:1|4):Line[]{
+ return Array.from({length:10},(_,i)=>{
+  const due=i===0?101n:i===9?99n:100n
+  return {vendor:i%3,due,received:i+1===missed?0n:due}
+ })
+}

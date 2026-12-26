@@ -15,7 +15,7 @@
   "duration": 180,
   "frameCount": 5400,
   "frameRate": "30/1",
-  "sizeBytes": 7864472,
+  "sizeBytes": 8067306,
   "video": "h264",
   "pixelFormat": "yuv420p",
   "resolution": [
@@ -28,18 +28,18 @@
     "peak": "-7.5 dB",
     "silentIntervals": [
       "silence_start: 84.5162",
-      "silence_end: 85.5239 | silence_duration: 1.00769"
+      "silence_end: 85.5239 | silence_duration: 1.00769",
+      "silence_start: 149.259",
+      "silence_end: 150.326 | silence_duration: 1.06627"
     ]
   },
   "blackIntervals": [],
   "cues": 36,
   "reviewFrames": [
-    "review/003s.jpg",
-    "review/020s.jpg",
-    "review/041s.jpg",
-    "review/057s.jpg",
-    "review/095s.jpg",
-    "review/134s.jpg",
+    "review/002s.jpg",
+    "review/137s.jpg",
+    "review/145s.jpg",
+    "review/154s.jpg",
     "review/179s.jpg"
   ],
   "scope": "Full stream decode, timestamp and format checks. Inspect review frames for content and caption alignment."
