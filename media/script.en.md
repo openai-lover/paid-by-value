@@ -1,18 +1,16 @@
 # Paid by Value | Nine bills paid. How much arrived?
 
-00:00:00  Both buyers paid nine out of ten invoices.
+00:00:00  Nine invoices paid. Would you offer credit?
 
-00:00:04  One paid eight ninety-nine. The other paid nine hundred.
+00:00:03  We ran two encrypted books on BNB testnet with Zama.
 
-00:00:09  One unit changes the result in this public example.
+00:00:09  The first buyer read eight hundred and ninety-nine units. Just short.
 
-00:00:13  We ran encrypted contracts on a local BNB testnet fork.
+00:00:15  Nine hundred units in the second round met the threshold.
 
-00:00:18  Both accounts ask about the same encrypted result handle.
+00:00:20  Only the designated reviewer could read both decisions.
 
-00:00:23  The designated supplier has permission. The unrelated wallet does not.
-
-00:00:28  That permission check belongs to the earlier fork.
+00:00:25  Here is our earlier fork test. It checks who can read a result.
 
 00:00:33  In this public example, nine invoices were paid in full.
 
@@ -50,17 +48,17 @@
 
 00:02:00  The contract grants the next supplier access to that result.
 
-00:02:05  We also deployed a new book on BNB testnet.
+00:02:05  Now check both public contracts at the same block.
 
-00:02:10  Three suppliers registered ten encrypted invoices.
+00:02:10  Each round closed after thirty steps.
 
-00:02:15  The buyer submitted all ten matching requests.
+00:02:15  The browser checks the code and both encrypted results.
 
-00:02:20  Our test buyer decrypted nine transfers. They totaled nine hundred.
+00:02:20  The public node cannot show the private amounts.
 
-00:02:25  The reviewer decrypted the final decision. Two means eligible.
+00:02:25  The same test buyer signed two separate reads.
 
-00:02:30  The buyer could read the transfers, but not that decision.
+00:02:30  The reviewer read one for the first round and two for the second.
 
 00:02:35  This check covers registered invoices. Other debts can go unseen.
 
@@ -70,4 +68,4 @@
 
 00:02:50  Transaction times and addresses can remain visible on the network.
 
-00:02:55  Try the public examples and inspect the encrypted fork evidence.
+00:02:55  Try both rounds and inspect the closing transactions.

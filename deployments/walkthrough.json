@@ -1,17 +1,16 @@
 {
-  "previousRevision": "558a2850f05f586b4e7bd8bda308f95fe299be53",
+  "previousRevision": "0807c3fe625a92f911e421adb1407afa796eade4",
   "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 23,
+  "tests": 26,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "6d42c8f6ce2feff6fecc2bd89c0db2cc5a5de50c7467afcec629c1b11095925e",
-    "media/pitch.mp4": "f9ea379a78b808c99fc7b6891290af8b2e2b4f83d53140560968807c5a7ae66c",
-    "media/captions.en.srt": "3cb247c0f63e104f0f8d282fb823bc660bc04973bdf10de44a4284c98fc8de1e",
-    "media/thumbnail.png": "944a60d698fc0ac56340915b3be9c57e04f2c423d6fdaf277993a2d48228b014"
+    "deployments/web.tar.gz": "f2e9494d4f67eeacdec4b9b6b0255add0dfed37475f7befeac2652986b6d4636",
+    "media/pitch.mp4": "3ae8dfa8b625fe804b6fb43c59789138374864782e6c7b66f917a61333080a5d",
+    "media/captions.en.srt": "5a6021207a2a88bcd889042c4c93c8141ad330b52fb1611013c59e72c1b1ad86",
+    "media/thumbnail.png": "09071d88529ab1675d07ce43f233c4ab2b6ed0a672a980b5760e57ac39d68a2f"
   },
   "assets": {
-    "assets/book-BszFooMn.js": "04bb79373fcd008ad9d05aa340a6b4365bb6040ac4f7a0ca7cdb944277535077",
-    "assets/executor-C9InUgyn.js": "7b2bbec45da1f5a74a7d26a11c208aa51e17b9a2a2949f2b3ae5f669537a9aad",
+    "assets/executor-oAR25T4w.js": "7cc7a74465e9e9ae4c7cb47e96eb25d2fa60b4791d29c1f081074ce9397984e8",
     "assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
     "assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6",
     "assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
@@ -20,18 +19,19 @@
     "assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff": "8d2c7b2eca91869d447851a9c8bd07edf629b26025eacb882291e03b384b4e35",
     "assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff": "7861a349af1e925a80d56547c2c9e0b1e9f6a9002a9a6867351da2f05122ad21",
     "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
-    "assets/index-CbheowC5.js": "77f28b22cbb7ac57af1cc674f1b6859e629b8ee77742c941ef99e806513724f2",
-    "assets/index-kUrUqCq1.css": "7c7b881dd666685e36eefddb04d8d32041133e879efed462294a7173535c67b9",
+    "assets/index-BaA2pdgO.css": "e15ecff9bf5f319ee7aa49a67b9f122c26a335d792979799b73c8c7033d95321",
+    "assets/index-Bx5dJJM4.js": "eec5549b0864f9e0a9346c34358352b3aaf61a977654257eccb4e4d5eb9ba31b",
+    "assets/pair-CeUpwLOB.js": "0025d98008ba4cfc40e0133d01f918fafd48a48f8b4524f3bef11849529b8ff0",
     "ibm-plex-mono-license.txt": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
     "ibm-plex-sans-license.txt": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd",
-    "index.html": "4e24275daef2e691027c0ecd76f5258d4b6438241d580edb5f793cf16e4322ff"
+    "index.html": "4c0f99a5bcfb3a6b64ca22ead155d17f0accb8a7b45ac8ef129e23b3ce8bc1ff"
   },
   "duration": 180,
   "verification": {
-    "start": 129.7,
+    "start": 124.7,
     "end": 155,
-    "measuredClickMs": 816,
-    "text": "One input. Two rejected changes.\n\nPublicNode · Block 150674095 ↗ · Block hash rechecked · 691 ms\n\nOriginal SDK proof\nHandle matched\nChange only the sender\nReverted\nChange only the target\nReverted\nSample 0x7d16af2…610500 · Block 0x01e83a3…5d2b0a\nPublic invoice book · 0x4E82224…cb33e1 ↗\nContract code\nMatched\nRoster hash\nMatched\nPhase\nFinalized\nClosing steps\n30 / 30\nEncrypted decision · 0x4f0cb82…610200\n\nRecorded events · 10 Registered · 10 Agreed ↗\nSigned test reads · buyer 900 / 1,000 · reviewer 2 (eligible).\n899 is local only. Plaintexts are reported, not exposed by RPC.",
+    "measuredClickMs": 1353,
+    "text": "Two books. One unit apart.\n\n9 of 10 paid in each trial · Synthetic invoices · 90% required\n\nInvoice 1 unpaid\n899 / 1,000\nBelow threshold · 1\nBook ↗ Final event ↗\nInvoice 4 unpaid\n900 / 1,000\nCriteria met · 2\nBook ↗ Final event ↗\n\nSigned SDK observations · Buyer read the amounts. The reviewer read each verdict. Public RPC does not expose these values.\n\nLive checks · Both books\n30 / 30 closed\nCode, roster and final handles\nMatched\nDecision access\nReviewer yes · Buyer no\nChanged sender or target\nBoth rejected\nBlock 150699398 ↗ · Hash rechecked · 1073 ms · Read only",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   }

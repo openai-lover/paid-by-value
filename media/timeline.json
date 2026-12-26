@@ -50,39 +50,34 @@
   ],
   "captions": [
     [
-      0.2,
-      4.5,
-      "Both buyers paid nine out of ten invoices."
+      0.12,
+      3.65,
+      "Nine invoices paid. Would you offer credit?"
     ],
     [
-      4.7,
-      8.6,
-      "One paid eight ninety-nine. The other paid nine hundred."
+      3.92,
+      9.45,
+      "We ran two encrypted books on BNB testnet with Zama."
     ],
     [
-      9,
-      12.5,
-      "One unit changes the result in this public example."
+      9.72,
+      15.25,
+      "The first buyer read eight hundred and ninety-nine units. Just short."
     ],
     [
-      13,
-      18,
-      "We ran encrypted contracts on a local BNB testnet fork."
+      15.52,
+      20.55,
+      "Nine hundred units in the second round met the threshold."
     ],
     [
-      18,
-      23,
-      "Both accounts ask about the same encrypted result handle."
+      20.82,
+      25.35,
+      "Only the designated reviewer could read both decisions."
     ],
     [
-      23,
-      28,
-      "The designated supplier has permission. The unrelated wallet does not."
-    ],
-    [
-      28.3,
-      32.6,
-      "That permission check belongs to the earlier fork."
+      25.62,
+      32.85,
+      "Here is our earlier fork test. It checks who can read a result."
     ],
     [
       33,
@@ -175,34 +170,34 @@
       "The contract grants the next supplier access to that result."
     ],
     [
-      125.3,
-      129.6,
-      "We also deployed a new book on BNB testnet."
+      125.12,
+      130.25,
+      "Now check both public contracts at the same block."
     ],
     [
-      130.3,
-      134.6,
-      "Three suppliers registered ten encrypted invoices."
+      130.52,
+      135.55,
+      "Each round closed after thirty steps."
     ],
     [
-      135.2,
-      139.6,
-      "The buyer submitted all ten matching requests."
+      135.82,
+      140.45,
+      "The browser checks the code and both encrypted results."
     ],
     [
-      140.15,
-      144.7,
-      "Our test buyer decrypted nine transfers. They totaled nine hundred."
+      140.72,
+      145.45,
+      "The public node cannot show the private amounts."
     ],
     [
-      145.2,
-      149.6,
-      "The reviewer decrypted the final decision. Two means eligible."
+      145.72,
+      149.85,
+      "The same test buyer signed two separate reads."
     ],
     [
-      150.2,
-      154.6,
-      "The buyer could read the transfers, but not that decision."
+      150.12,
+      154.85,
+      "The reviewer read one for the first round and two for the second."
     ],
     [
       155,
@@ -225,18 +220,21 @@
       "Transaction times and addresses can remain visible on the network."
     ],
     [
-      175,
-      180,
-      "Try the public examples and inspect the encrypted fork evidence."
+      175.12,
+      179.85,
+      "Try both rounds and inspect the closing transactions."
     ]
   ],
-  "thumb": 143,
+  "thumb": 12,
   "checks": [
     2,
+    12,
     27,
     126,
+    128,
     134,
     143,
+    152,
     154,
     179
   ],
@@ -247,8 +245,12 @@
   "replayHz": 2,
   "website": "paid-by-value-kyuminkim.vercel.app",
   "verification": [
-    129.7,
+    124.7,
     155,
-    "Public invoice book"
+    "Two books"
+  ],
+  "intro": [
+    3.5,
+    25
   ]
 }

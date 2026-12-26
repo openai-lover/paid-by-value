@@ -7,10 +7,10 @@
   "duration": 180,
   "sourceFrames": 361,
   "verification": {
-    "start": 129.7,
+    "start": 124.7,
     "end": 155,
-    "measuredClickMs": 816,
-    "text": "One input. Two rejected changes.\n\nPublicNode · Block 150674095 ↗ · Block hash rechecked · 691 ms\n\nOriginal SDK proof\nHandle matched\nChange only the sender\nReverted\nChange only the target\nReverted\nSample 0x7d16af2…610500 · Block 0x01e83a3…5d2b0a\nPublic invoice book · 0x4E82224…cb33e1 ↗\nContract code\nMatched\nRoster hash\nMatched\nPhase\nFinalized\nClosing steps\n30 / 30\nEncrypted decision · 0x4f0cb82…610200\n\nRecorded events · 10 Registered · 10 Agreed ↗\nSigned test reads · buyer 900 / 1,000 · reviewer 2 (eligible).\n899 is local only. Plaintexts are reported, not exposed by RPC.",
+    "measuredClickMs": 1353,
+    "text": "Two books. One unit apart.\n\n9 of 10 paid in each trial · Synthetic invoices · 90% required\n\nInvoice 1 unpaid\n899 / 1,000\nBelow threshold · 1\nBook ↗ Final event ↗\nInvoice 4 unpaid\n900 / 1,000\nCriteria met · 2\nBook ↗ Final event ↗\n\nSigned SDK observations · Buyer read the amounts. The reviewer read each verdict. Public RPC does not expose these values.\n\nLive checks · Both books\n30 / 30 closed\nCode, roster and final handles\nMatched\nDecision access\nReviewer yes · Buyer no\nChanged sender or target\nBoth rejected\nBlock 150699398 ↗ · Hash rechecked · 1073 ms · Read only",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },

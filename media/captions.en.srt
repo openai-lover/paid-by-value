@@ -1,178 +1,173 @@
 1
-00:00:00,200 --> 00:00:04,500
-Both buyers paid nine out of ten invoices.
+00:00:00,120 --> 00:00:03,650
+Nine invoices paid.
+Would you offer credit?
 
 2
-00:00:04,700 --> 00:00:08,600
-One paid eight ninety-nine.
-The other paid nine hundred.
+00:00:03,920 --> 00:00:09,450
+We ran two encrypted books
+on BNB testnet with Zama.
 
 3
-00:00:09,000 --> 00:00:12,500
-One unit changes the result
-in this public example.
+00:00:09,720 --> 00:00:15,250
+The first buyer read eight hundred
+and ninety-nine units. Just short.
 
 4
-00:00:13,000 --> 00:00:18,000
-We ran encrypted contracts
-on a local BNB testnet fork.
+00:00:15,520 --> 00:00:20,550
+Nine hundred units in the
+second round met the threshold.
 
 5
-00:00:18,000 --> 00:00:23,000
-Both accounts ask about the
-same encrypted result handle.
+00:00:20,820 --> 00:00:25,350
+Only the designated reviewer
+could read both decisions.
 
 6
-00:00:23,000 --> 00:00:28,000
-The designated supplier has permission.
-The unrelated wallet does not.
+00:00:25,620 --> 00:00:32,850
+Here is our earlier fork test.
+It checks who can read a result.
 
 7
-00:00:28,300 --> 00:00:32,600
-That permission check
-belongs to the earlier fork.
-
-8
 00:00:33,000 --> 00:00:39,000
 In this public example, nine
 invoices were paid in full.
 
-9
+8
 00:00:39,000 --> 00:00:45,000
 A single unit changes whether
 the buyer clears both thresholds.
 
-10
+9
 00:00:45,000 --> 00:00:50,000
 Suppose I am about to
 ship goods on credit.
 
-11
+10
 00:00:50,000 --> 00:00:55,000
 I want a payment check. My competitors
 want to protect their prices.
 
-12
+11
 00:00:55,000 --> 00:01:00,000
 Three suppliers register ten invoices.
 The buyer confirms each amount.
 
-13
+12
 00:01:00,000 --> 00:01:05,000
 The roster closes before payment.
 Unpaid invoices stay in the total.
 
-14
+13
 00:01:05,000 --> 00:01:10,000
 We used the official confidential
 test token with synthetic balances.
 
-15
+14
 00:01:10,000 --> 00:01:15,000
 The contract caps each payment
 request at the outstanding amount.
 
-16
+15
 00:01:15,000 --> 00:01:20,000
 The token returns a handle for
 the amount actually transferred.
 
-17
+16
 00:01:20,000 --> 00:01:25,000
 The contract uses that encrypted
 return in its next calculation.
 
-18
+17
 00:01:25,000 --> 00:01:30,000
 Here is the rule, illustrated with
 a separate public calculation.
 
-19
+18
 00:01:30,000 --> 00:01:35,000
 At least nine invoices must be
 paid in full by their deadlines.
 
-20
+19
 00:01:35,000 --> 00:01:40,000
 At least ninety percent of the
 total value must arrive on time.
 
-21
+20
 00:01:40,000 --> 00:01:45,000
 Partial receipts increase value
 without adding a completed invoice.
 
-22
+21
 00:01:45,000 --> 00:01:50,000
 Disputes or excessive concentration
 send the record for review.
 
-23
+22
 00:01:50,000 --> 00:01:55,000
 Now compare the final handle
 from the local encrypted run.
 
-24
+23
 00:01:55,000 --> 00:02:00,000
 Zama computes one decision without
 sharing the running totals.
 
-25
+24
 00:02:00,000 --> 00:02:05,000
 The contract grants the next
 supplier access to that result.
 
+25
+00:02:05,120 --> 00:02:10,250
+Now check both public
+contracts at the same block.
+
 26
-00:02:05,300 --> 00:02:09,600
-We also deployed a new
-book on BNB testnet.
+00:02:10,520 --> 00:02:15,550
+Each round closed after thirty steps.
 
 27
-00:02:10,300 --> 00:02:14,600
-Three suppliers registered
-ten encrypted invoices.
+00:02:15,820 --> 00:02:20,450
+The browser checks the code
+and both encrypted results.
 
 28
-00:02:15,200 --> 00:02:19,600
-The buyer submitted all
-ten matching requests.
+00:02:20,720 --> 00:02:25,450
+The public node cannot
+show the private amounts.
 
 29
-00:02:20,150 --> 00:02:24,700
-Our test buyer decrypted nine
-transfers. They totaled nine hundred.
+00:02:25,720 --> 00:02:29,850
+The same test buyer
+signed two separate reads.
 
 30
-00:02:25,200 --> 00:02:29,600
-The reviewer decrypted the final
-decision. Two means eligible.
+00:02:30,120 --> 00:02:34,850
+The reviewer read one for the
+first round and two for the second.
 
 31
-00:02:30,200 --> 00:02:34,600
-The buyer could read the
-transfers, but not that decision.
-
-32
 00:02:35,000 --> 00:02:40,000
 This check covers registered
 invoices. Other debts can go unseen.
 
-33
+32
 00:02:40,000 --> 00:02:45,000
 A supplier can continue reviewing
 terms or discuss prepayment.
 
-34
+33
 00:02:45,000 --> 00:02:50,000
 The result informs a conversation.
 People still decide the terms.
 
-35
+34
 00:02:50,000 --> 00:02:55,000
 Transaction times and addresses
 can remain visible on the network.
 
-36
-00:02:55,000 --> 00:03:00,000
-Try the public examples and inspect
-the encrypted fork evidence.
+35
+00:02:55,120 --> 00:02:59,850
+Try both rounds and inspect
+the closing transactions.

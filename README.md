@@ -2,7 +2,7 @@
 
 ## Judge walkthrough · 26 December 2026
 
-Select Check Zama testnet to verify the deployed book. Three test suppliers registered ten encrypted invoices. The buyer agreed to ten and paid nine. Its signed SDK read totaled 900 test units. After 30 closing steps the designated reviewer decrypted decision 2. The 899 example is a local comparison. All amounts and parties are synthetic.
+Check both rounds compares two Zama books on BSC testnet. Each buyer trial paid 9 of 10 synthetic invoices. Buyer SDK reads totaled 899 and 900 of 1,000. Reviewer reads returned 1 and 2. Verify both contracts and permissions at one block. Private values come from signed test reads. The public record includes 135 distinct transactions and 18 payments. No real assets were used.
 
 [Open the interactive check](https://paid-by-value-kyuminkim.vercel.app/) · [Watch the new pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -12,13 +12,19 @@ Select Check Zama testnet to verify the deployed book. Three test suppliers regi
 
 [Review the records](https://paid-by-value-kyuminkim.vercel.app/) · [English pitch script](media/script.en.md) · [Video status](submission/links.json) · [Zama settlement code](https://github.com/openai-lover/paid-by-value/blob/d6ab795ee37aa38fb287dddbc6f04fa56104c6b2/contracts/PaidByValue.sol#L37-L48)
 
-1. Select **Compare payment records**. Both buyers paid nine invoices. On the same 1,000-unit book, missing invoice 1 leaves 899 received. Missing invoice 4 leaves exactly 900.
+1. Select **Compare payment records**. The same test buyer paid nine invoices in each round. On the same 1,000-unit book, missing invoice 1 leaves 899 received. Missing invoice 4 leaves exactly 900.
 2. Open **Inspect evidence** to see a separate ten-invoice round executed on a fork of BNB Smart Chain testnet.
 3. Compare the two permission checks on one result under **Access check**. Try **Change one unit** to see an exact cutoff, then **Test missing evidence**.
 
 The web app combines public arithmetic, a recorded fork and an optional fresh Zama testnet read. It asks for no wallet or personal data. The SDK and contract tests are runnable separately. **The separate live testnet round produced decision 2.** The browser reads current book state without requesting signatures.
 
-## Public round on BSC testnet
+## Two public rounds on BSC testnet
+
+[899 book](evidence/live97-899/README.md) · [900 book](evidence/live97/README.md) · [Check both with public RPC](scripts/check-live97.mjs)
+
+Both use the same supplier arrangement, same invoice amounts and same dedicated test buyer. The rounds have different deadlines, references and encrypted inputs. Missing the first invoice leaves 899 and decision 1. Missing the fourth leaves 900 and decision 2. The browser rechecks the contract code, roster, closing index, handle and buyer and reviewer access at a pinned block. Amounts and plaintext verdicts are signed SDK observations.
+
+### First trial with 900 received
 
 [Deployed book](https://testnet.bscscan.com/address/0x4E8222455607653ffAca8deDdA8b8a8379cb33e1) · [Registry](https://testnet.bscscan.com/address/0xb00418B0b3Dd0471908d15E5B08e3199B9ae4AA6) · [Final transaction](https://testnet.bscscan.com/tx/0x16d389de006c81b099dcd816be6b00997468fc9d815bd131d9477bc926c04663) · [68 transactions and scope](evidence/live97/README.md)
 
@@ -28,7 +34,7 @@ The following sections describe the earlier fixtures, fork and input-only experi
 
 ## Check one input in the browser
 
-Select **Check Zama testnet** for an independent, unsigned check of a
+Select **Check both rounds** for an independent, unsigned check of a
 [public SDK sample](fixtures/challenge.json). The browser contacts PublicNode
 only on request. The node can observe the fixture and normal connection
 metadata. There is no wallet request. The [reader](src/executor.ts) checks
@@ -42,8 +48,7 @@ check inconclusive. No archived response is substituted.
 used blocks 150669503 and 150669506 in Chrome and 150669583 in Node. Run
 `node --import tsx scripts/public-input.mjs` to check a fresh block. The
 six-request interval includes transport and ABI work. It measures no
-settlement, mining or decryption time. The 899 and 900 amounts are a
-**separate local calculation**. The later public round separately reproduced the 900 example. The 899 case remains local.
+settlement, mining or decryption time. The arithmetic examples are local controls. Both values were also observed in the two signed testnet trials linked above.
 Offline [control tests](tests/executor.test.ts) also cover a wrong chain,
 changed block, wrong handle and unexpected revert.
 

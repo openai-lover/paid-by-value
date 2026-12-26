@@ -14,14 +14,14 @@ const short=(value:string)=>value.slice(0,9)+'…'+value.slice(-6)
 const good=handle.length===66&&log.includes('[PASS] test_sdkRound()')
 document.title='Paid by Value · Supplier review'
 at('main').innerHTML=`
-<header><div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" fill="currentColor" rx="7"/><path d="M7 11h22M7 18h13M7 25h10M21 25l3 3 6-9" fill="none" stroke="white" stroke-width="3"/></svg>Paid by Value</div><span>Supplier review</span><button data-verify-now>Check Zama testnet ↗</button><button data-evidence>Inspect evidence</button></header>
+<header><div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" fill="currentColor" rx="7"/><path d="M7 11h22M7 18h13M7 25h10M21 25l3 3 6-9" fill="none" stroke="white" stroke-width="3"/></svg>Paid by Value</div><span>Supplier review</span><button data-verify-now>Check both rounds ↗</button><button data-evidence>Inspect evidence</button></header>
 <div class="title"><h1>Would you offer the same terms?</h1><span id="kind"></span></div>
 <section id="sheet" aria-live="polite"></section>
 <nav id="transport" aria-label="Review controls"></nav>
 <div class="explore"><b>Explore the decision</b><button data-book>Public invoices</button><button data-access>Access check</button><button data-limit>Change one unit</button></div>
 <footer>For the next supplier’s terms review. Only registered invoices count. Addresses and timing can remain public.</footer>`
 const evidence=`<h2 id="modal">What ran on the earlier fork?</h2>
-<p>Local execution on BSC testnet state at block ${chain.blockNumber}. Test balances and amounts are synthetic. The earlier fork used a separate book. Check Zama testnet for the public deployment.</p>
+<p>Local execution on BSC testnet state at block ${chain.blockNumber}. Test balances and amounts are synthetic. The earlier fork used a separate book. Check both rounds for the public deployment.</p>
 <h3>1. Agree on ten invoices</h3>
 <p>Three suppliers and one buyer submitted separate Zama SDK inputs. The contract matched their amounts before payment. Unpaid invoices stay in the denominator.</p>
 <dl><dt>Official cUSDCMock</dt><dd><a href="https://testnet.bscscan.com/address/${chain.token}" target="_blank" rel="noreferrer">${chain.token}</a></dd>
@@ -73,7 +73,7 @@ at('[data-access]').onclick=()=>show(5)
 
 const lab=document.createElement('dialog')
 lab.className='rpc'
-lab.setAttribute('aria-label','Check the public book and encrypted input')
+lab.setAttribute('aria-label','Check both public books and the encrypted input')
 lab.innerHTML='<button data-verify-close>Close ×</button><b>Zama · BSC testnet 97</b><div id="lab" aria-live="polite"></div><button data-repeat>Check again ↻</button>'
 document.body.append(lab)
 const retry=lab.querySelector<HTMLButtonElement>('[data-repeat]')!
@@ -83,29 +83,29 @@ async function testnet(){
  if(at('[data-run]').textContent==='Pause')at('[data-run]').click()
  const report=at('#lab')
  retry.disabled=true
- report.innerHTML='<h2>Checking the book and one input…</h2><p>Reading the contract and checking a public SDK sample via PublicNode. No wallet or transaction.</p>'
+ report.innerHTML='<h2>Checking two books and their access rules…</h2><p>Reading BSC 97 via PublicNode. No wallet needed.</p>'
  if(!lab.open)lab.showModal()
 
  try{
   const {checkInput}=await import('./executor.ts')
-  const {bookUrl,book,lastAgreement}=await import('./book.ts')
-  const r=await checkInput(fetch,true)
-  const live=r.book
-  const deployment=live?`<div class="local">Public invoice book · <a href="${bookUrl}" target="_blank" rel="noreferrer">${short(book)} ↗</a></div>
-  <div class="scores"><div>Contract code <b>Matched</b></div><div>Roster hash <b>Matched</b></div></div>
-  <div class="rpc-row">Phase <strong>${live.phase}</strong> Closing steps <strong>${live.step} / 30</strong></div>
-  <code>Encrypted decision · ${live.decision?short(live.decision):'No handle yet'}</code>
-  <p>Recorded events · 10 Registered · <a target="_blank" rel="noreferrer" href="${lastAgreement}">10 Agreed ↗</a><br>Signed test reads · buyer 900 / 1,000 · reviewer 2 (eligible).<br>899 is local only. Plaintexts are reported, not exposed by RPC.</p>`
-  :`<p>Public book check inconclusive. <a href="${bookUrl}" target="_blank" rel="noreferrer">Inspect the contract ↗</a></p>`
-  report.innerHTML=`<div data-verify-result data-state="${live?'measured':'inconclusive'}"><h2>One input. Two rejected changes.</h2>
-  <p>PublicNode · <a target="_blank" rel="noreferrer" href="https://testnet.bscscan.com/block/${r.block}">Block ${r.block} ↗</a> · Block hash rechecked · ${r.ms} ms</p>
-  <div class="rpc-row">Original SDK proof <strong>Handle matched</strong></div>
-  <div class="rpc-row">Change only the sender <strong>Reverted</strong></div>
-  <div class="rpc-row">Change only the target <strong>Reverted</strong></div>
-  <code>Sample ${short(r.handle)} · Block ${short(r.hash)}</code>
-  ${deployment}</div>`
+  const r=await checkInput(fetch,'pair')
+  if(!r.pair)throw Error('Two rounds required')
+  report.innerHTML=`<div data-verify-result data-state="measured">
+  <h2>Two books. One unit apart.</h2>
+  <p>9 of 10 paid in each trial · Synthetic invoices · 90% required</p>
+  <div class="scores pair-scores">${r.pair.map(row=>`<div><span>Invoice ${row.missed} unpaid</span>
+    <b><strong>${row.amount}</strong> / 1,000</b>
+    <b>${row.verdict===2?'Criteria met':'Below threshold'} · ${row.verdict}</b>
+    <a href="https://testnet.bscscan.com/address/${row.book}" target="_blank" rel="noreferrer">Book ↗</a>
+    <a href="https://testnet.bscscan.com/tx/${row.closing}" target="_blank" rel="noreferrer">Final event ↗</a></div>`).join('')}</div>
+  <p>Signed SDK observations · Buyer read the amounts. The reviewer read each verdict. Public RPC does not expose these values.</p>
+  <div class="rpc-row">Live checks · Both books <strong>30 / 30 closed</strong></div>
+  <div class="rpc-row">Code, roster and final handles <strong>Matched</strong></div>
+  <div class="rpc-row">Decision access <strong>Reviewer yes · Buyer no</strong></div>
+  <div class="rpc-row">Changed sender or target <strong>Both rejected</strong></div>
+  <small><a target="_blank" rel="noreferrer" href="https://testnet.bscscan.com/block/${r.block}">Block ${r.block} ↗</a> · Hash rechecked · ${r.ms} ms · Read only</small></div>`
  }catch{
-  report.innerHTML='<div data-verify-result data-state="inconclusive"><h2>Testnet check inconclusive.</h2><p>The response, input binding or block could not be confirmed. No recorded result was substituted.</p></div>'
+  report.innerHTML='<div data-verify-result data-state="inconclusive"><h2>Testnet check inconclusive.</h2><p>One or more public checks failed. No recorded result was substituted.</p></div>'
  }finally{retry.disabled=false}
 }
 at('[data-verify-now]').onclick=testnet
