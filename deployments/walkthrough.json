@@ -1,16 +1,17 @@
 {
-  "previousRevision": "c997a1d0e1d840c25165d02560ed21bef142fd3e",
+  "previousRevision": "558a2850f05f586b4e7bd8bda308f95fe299be53",
   "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 18,
+  "tests": 23,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "401a17bf0df5d585f6f958167a3d668c23487db535564c8f59b0db36ce6012cf",
-    "media/pitch.mp4": "bb892da10733e9ee06ced06878ac27d51106ae8d9f735be7f0eab02438423f70",
-    "media/captions.en.srt": "23d6a5bcd502f20ed0a8db5e868c7d2aae05b9a3515c4727fde45d680600b059",
-    "media/thumbnail.png": "f1eaad61f8811737bb5d64139dea9bfade11671dc6d74c61704cb8977a9f4dc9"
+    "deployments/web.tar.gz": "6d42c8f6ce2feff6fecc2bd89c0db2cc5a5de50c7467afcec629c1b11095925e",
+    "media/pitch.mp4": "f9ea379a78b808c99fc7b6891290af8b2e2b4f83d53140560968807c5a7ae66c",
+    "media/captions.en.srt": "3cb247c0f63e104f0f8d282fb823bc660bc04973bdf10de44a4284c98fc8de1e",
+    "media/thumbnail.png": "944a60d698fc0ac56340915b3be9c57e04f2c423d6fdaf277993a2d48228b014"
   },
   "assets": {
-    "assets/executor-Du_8zH_A.js": "e02cccd3f1e9284d4820ae133713c74008c3fe36a571b6dd0aa83c86e94bf371",
+    "assets/book-BszFooMn.js": "04bb79373fcd008ad9d05aa340a6b4365bb6040ac4f7a0ca7cdb944277535077",
+    "assets/executor-C9InUgyn.js": "7b2bbec45da1f5a74a7d26a11c208aa51e17b9a2a2949f2b3ae5f669537a9aad",
     "assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
     "assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6",
     "assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
@@ -19,18 +20,18 @@
     "assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff": "8d2c7b2eca91869d447851a9c8bd07edf629b26025eacb882291e03b384b4e35",
     "assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff": "7861a349af1e925a80d56547c2c9e0b1e9f6a9002a9a6867351da2f05122ad21",
     "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
-    "assets/index-CLOmSdBc.js": "638ff877ba4441c7626ad62c62e6d5067db6c20987e4588a71b832fb269f397b",
+    "assets/index-CbheowC5.js": "77f28b22cbb7ac57af1cc674f1b6859e629b8ee77742c941ef99e806513724f2",
     "assets/index-kUrUqCq1.css": "7c7b881dd666685e36eefddb04d8d32041133e879efed462294a7173535c67b9",
     "ibm-plex-mono-license.txt": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
     "ibm-plex-sans-license.txt": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd",
-    "index.html": "9552520d90efff050d3662713f2cb6b8d687945b464cc0ea171c7c13924ea7ba"
+    "index.html": "4e24275daef2e691027c0ecd76f5258d4b6438241d580edb5f793cf16e4322ff"
   },
   "duration": 180,
   "verification": {
-    "start": 139.7,
-    "end": 150,
-    "measuredClickMs": 932,
-    "text": "One input. Two rejected changes.\n\nPublicNode · Block 150670463 · Block hash rechecked · 585 ms\n\nOriginal SDK proof\nHandle matched\nChange only the sender\nReverted\nChange only the target\nReverted\nHandle 0x7d16af2…610500 · Block 0xb07ed4e…bb873d\nSeparate local calculation · Same 10 invoices\n899 / 1,000\nBelow threshold\n900 / 1,000\nCriteria met\n\nUnsigned calls verify a public synthetic input only. The invoice decisions were not run or decrypted on testnet.",
+    "start": 129.7,
+    "end": 155,
+    "measuredClickMs": 816,
+    "text": "One input. Two rejected changes.\n\nPublicNode · Block 150674095 ↗ · Block hash rechecked · 691 ms\n\nOriginal SDK proof\nHandle matched\nChange only the sender\nReverted\nChange only the target\nReverted\nSample 0x7d16af2…610500 · Block 0x01e83a3…5d2b0a\nPublic invoice book · 0x4E82224…cb33e1 ↗\nContract code\nMatched\nRoster hash\nMatched\nPhase\nFinalized\nClosing steps\n30 / 30\nEncrypted decision · 0x4f0cb82…610200\n\nRecorded events · 10 Registered · 10 Agreed ↗\nSigned test reads · buyer 900 / 1,000 · reviewer 2 (eligible).\n899 is local only. Plaintexts are reported, not exposed by RPC.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   }

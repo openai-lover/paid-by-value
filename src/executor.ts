@@ -1,3 +1,4 @@
+import {inspectBook} from './book.ts'
 import {encodeFunctionData,parseAbi,type Hex} from 'viem'
 import fixture from '../fixtures/challenge.json'
 import round from '../evidence/public/round.json'
@@ -8,11 +9,11 @@ const executor='0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08'
 const outsider=record.permissionCheck.outsiderDenied
 const abi=parseAbi(['function verifyInput(bytes32,address,bytes,uint8) returns (bytes32)'])
 export const sample=fixture.handle
-export async function checkInput(send:typeof fetch=fetch){
+export async function checkInput(send:typeof fetch=fetch,withBook=false){
  const start=performance.now()
  const timeout=AbortSignal.timeout(11500)
  let seq=0
- async function request(method:'eth_chainId'|'eth_getBlockByNumber'|'eth_call',params:unknown[],negative=false){
+ async function request(method:'eth_chainId'|'eth_getBlockByNumber'|'eth_call'|'eth_getCode',params:unknown[],negative=false){
    const id=++seq
    const response=await send(endpoint,{
      method:'POST',headers:{'content-type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',
@@ -41,7 +42,8 @@ export async function checkInput(send:typeof fetch=fetch){
  if(result!==sample)throw Error('Unexpected handle')
  await verify(outsider,contractAddress,true)
  await verify(account,outsider,true)
+ const book=withBook?await inspectBook(block.number as Hex,request).catch(()=>null):null
  const end=await request('eth_getBlockByNumber',[block.number,false])
  if(end.hash!==block.hash||end.number!==block.number)throw Error('Inconsistent block')
- return {block:Number(BigInt(block.number)),hash:block.hash as Hex,handle:sample,ms:Math.round(performance.now()-start)}
+ return {book,block:Number(BigInt(block.number)),hash:block.hash as Hex,handle:sample,ms:Math.round(performance.now()-start)}
 }

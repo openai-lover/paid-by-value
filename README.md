@@ -2,7 +2,7 @@
 
 ## Judge walkthrough · 26 December 2026
 
-Compare the same ten bills with a different one left unpaid. Both buyers pay nine, but 899 falls short and 900 qualifies. The arithmetic is public and synthetic. Check Zama testnet verifies an encrypted test input and two rejected changes. The book runs on a fork. Public deployment and signed decryption remain open.
+Select Check Zama testnet to verify the deployed book. Three test suppliers registered ten encrypted invoices. The buyer agreed to ten and paid nine. Its signed SDK read totaled 900 test units. After 30 closing steps the designated reviewer decrypted decision 2. The 899 example is a local comparison. All amounts and parties are synthetic.
 
 [Open the interactive check](https://paid-by-value-kyuminkim.vercel.app/) · [Watch the new pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -16,7 +16,15 @@ Compare the same ten bills with a different one left unpaid. Both buyers pay nin
 2. Open **Inspect evidence** to see a separate ten-invoice round executed on a fork of BNB Smart Chain testnet.
 3. Compare the two permission checks on one result under **Access check**. Try **Change one unit** to see an exact cutoff, then **Test missing evidence**.
 
-The web app combines public arithmetic, a recorded fork and an optional fresh Zama testnet read. It asks for no wallet or personal data. The SDK and contract tests are runnable separately. **The fork produced an encrypted handle and two different permission outcomes. No public book deployment or signed user decryption has been verified.**
+The web app combines public arithmetic, a recorded fork and an optional fresh Zama testnet read. It asks for no wallet or personal data. The SDK and contract tests are runnable separately. **The separate live testnet round produced decision 2.** The browser reads current book state without requesting signatures.
+
+## Public round on BSC testnet
+
+[Deployed book](https://testnet.bscscan.com/address/0x4E8222455607653ffAca8deDdA8b8a8379cb33e1) · [Registry](https://testnet.bscscan.com/address/0xb00418B0b3Dd0471908d15E5B08e3199B9ae4AA6) · [Final transaction](https://testnet.bscscan.com/tx/0x16d389de006c81b099dcd816be6b00997468fc9d815bd131d9477bc926c04663) · [68 transactions and scope](evidence/live97/README.md)
+
+The buyer left invoice four unpaid. The test buyer read nine mock transfer amounts using the Zama SDK. They sum to 900 base units. The separate reviewer read one result after finalization. These are local observations by the authorized roles. Anyone can verify the receipts, code, roster and ACL with `node scripts/check-live97.mjs`. No signed permits are included. The reviewer could access the decision. The buyer and vendors could not at the observed block.
+
+The following sections describe the earlier fixtures, fork and input-only experiments.
 
 ## Check one input in the browser
 
@@ -35,13 +43,13 @@ used blocks 150669503 and 150669506 in Chrome and 150669583 in Node. Run
 `node --import tsx scripts/public-input.mjs` to check a fresh block. The
 six-request interval includes transport and ABI work. It measures no
 settlement, mining or decryption time. The 899 and 900 amounts are a
-**separate local calculation**. Neither was decrypted on the testnet.
+**separate local calculation**. The later public round separately reproduced the 900 example. The 899 case remains local.
 Offline [control tests](tests/executor.test.ts) also cover a wrong chain,
 changed block, wrong handle and unexpected revert.
 
 ## What the public testnet verified
 
-At [block 150524499](https://testnet.bscscan.com/block/150524499), Zama’s registered executor returned **31 of 31 expected input handles** in unsigned RPC simulations. Two controls changing only the submitting party or target contract reverted. These checks used public synthetic inputs. The book had no public bytecode, and neither role held public permission for its fork-only decision. The differing permissions shown in the demo belong to the separate local fork.
+At [block 150524499](https://testnet.bscscan.com/block/150524499), Zama’s registered executor returned **31 of 31 expected input handles** in unsigned RPC simulations. Two controls changing only the submitting party or target contract reverted. These checks used public synthetic inputs. The earlier fixture book had no public bytecode, and neither role held public permission for its fork-only decision. The differing permissions shown in the demo belong to the separate local fork.
 
 [Testnet methods and limits](evidence/testnet/README.md) · [Raw RPC observations](evidence/testnet/observed.json) · [Offline checks](tests/public-rpc.test.ts)
 
@@ -107,7 +115,7 @@ The [Zama registry](https://github.com/zama-ai/protocol-registry/blob/main/testn
 
 [Meter limits](evidence/public/chain.json) are 20 million HCU per transaction, 5 million depth and 281,474,976,710,655 per block. The original one-word meter read returned the block number. The [corrected two-word read](evidence/public/meter.json) shows meter value zero at that historical block. Neither value measures this book's work. [HCU limits](https://docs.zama.org/protocol/solidity-guides/fhe-computation-costs/hcu.md) differ from gas. On a block limit wait and inspect the index. On a depth or transaction limit split the work and retest. Never publish a partial root.
 
-The host-side ACL checks do not demonstrate a decrypted payment, a zero-transfer result or a final plaintext verdict. Live submission, confirmation, coprocessor time, user decryption, refresh recovery and physical phone performance remain unmeasured. The separate sealed round needs dedicated test accounts, revocable approvals, a public deployment and two user-signed reads. There is no credit rating, proof of complete company obligations or audit.
+Access checks alone cannot establish the amounts. See the separate [signed test reads](evidence/live97/round.json). The public round did not measure a zero transfer, refresh recovery, coprocessor latency or physical phone performance. There is no credit rating, proof of complete company obligations or audit.
 
 ## Credits
 

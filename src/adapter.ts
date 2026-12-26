@@ -30,7 +30,10 @@ export class Session {
   const values=await this.sdk.decryption.decryptValues([{encryptedValue:handle,contractAddress:contract}])
   this.active()
   const value=values[handle]
-  if(typeof value!=='bigint'||value<0n||value>2n)throw Error('Unexpected result')
+  // SDK 3.10 returns euint8 decisions as numbers and euint64 transfers as bigint.
+  const valid = typeof value==='number' ? Number.isSafeInteger(value)&&value>=0&&value<=2
+   : typeof value==='bigint'&&value>=0n&&value<=2n
+  if(!valid)throw Error('Unexpected result')
   return {status:'decrypted',decision:Number(value)} as const
  }
 }

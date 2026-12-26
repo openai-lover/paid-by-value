@@ -28,9 +28,9 @@ The designated supplier has permission.
 The unrelated wallet does not.
 
 7
-00:00:28,000 --> 00:00:33,000
-We checked permissions. Signed
-decryption is still pending.
+00:00:28,300 --> 00:00:32,600
+That permission check
+belongs to the earlier fork.
 
 8
 00:00:33,000 --> 00:00:39,000
@@ -123,34 +123,34 @@ The contract grants the next
 supplier access to that result.
 
 26
-00:02:05,000 --> 00:02:10,000
-No public deployment or signed
-reading is claimed here.
+00:02:05,300 --> 00:02:09,600
+We also deployed a new
+book on BNB testnet.
 
 27
-00:02:10,000 --> 00:02:15,000
-A missing signature could mean
-the user cancelled the request.
+00:02:10,300 --> 00:02:14,600
+Three suppliers registered
+ten encrypted invoices.
 
 28
-00:02:15,000 --> 00:02:20,000
-Check the same handle again.
-Never repeat a payment to recover.
+00:02:15,200 --> 00:02:19,600
+The buyer submitted all
+ten matching requests.
 
 29
-00:02:20,400 --> 00:02:25,300
-Now check a sample encrypted
-input on BNB testnet.
+00:02:20,150 --> 00:02:24,700
+Our test buyer decrypted nine
+transfers. They totaled nine hundred.
 
 30
-00:02:25,500 --> 00:02:30,000
-Change the sender or contract
-and the executor rejects it.
+00:02:25,200 --> 00:02:29,600
+The reviewer decrypted the final
+decision. Two means eligible.
 
 31
-00:02:30,000 --> 00:02:35,000
-Trusted accounting is simpler if
-everyone can share their books.
+00:02:30,200 --> 00:02:34,600
+The buyer could read the
+transfers, but not that decision.
 
 32
 00:02:35,000 --> 00:02:40,000

@@ -7,10 +7,10 @@
   "duration": 180,
   "sourceFrames": 361,
   "verification": {
-    "start": 139.7,
-    "end": 150,
-    "measuredClickMs": 932,
-    "text": "One input. Two rejected changes.\n\nPublicNode · Block 150670463 · Block hash rechecked · 585 ms\n\nOriginal SDK proof\nHandle matched\nChange only the sender\nReverted\nChange only the target\nReverted\nHandle 0x7d16af2…610500 · Block 0xb07ed4e…bb873d\nSeparate local calculation · Same 10 invoices\n899 / 1,000\nBelow threshold\n900 / 1,000\nCriteria met\n\nUnsigned calls verify a public synthetic input only. The invoice decisions were not run or decrypted on testnet.",
+    "start": 129.7,
+    "end": 155,
+    "measuredClickMs": 816,
+    "text": "One input. Two rejected changes.\n\nPublicNode · Block 150674095 ↗ · Block hash rechecked · 691 ms\n\nOriginal SDK proof\nHandle matched\nChange only the sender\nReverted\nChange only the target\nReverted\nSample 0x7d16af2…610500 · Block 0x01e83a3…5d2b0a\nPublic invoice book · 0x4E82224…cb33e1 ↗\nContract code\nMatched\nRoster hash\nMatched\nPhase\nFinalized\nClosing steps\n30 / 30\nEncrypted decision · 0x4f0cb82…610200\n\nRecorded events · 10 Registered · 10 Agreed ↗\nSigned test reads · buyer 900 / 1,000 · reviewer 2 (eligible).\n899 is local only. Plaintexts are reported, not exposed by RPC.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },

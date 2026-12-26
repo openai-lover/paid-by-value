@@ -2,7 +2,7 @@
 
 ## Judge walkthrough · 26 December 2026
 
-Compare the same ten bills with a different one left unpaid. Both buyers pay nine, but 899 falls short and 900 qualifies. The arithmetic is public and synthetic. Check Zama testnet verifies an encrypted test input and two rejected changes. The book runs on a fork. Public deployment and signed decryption remain open.
+Select Check Zama testnet to verify the deployed book. Three test suppliers registered ten encrypted invoices. The buyer agreed to ten and paid nine. Its signed SDK read totaled 900 test units. After 30 closing steps the designated reviewer decrypted decision 2. The 899 example is a local comparison. All amounts and parties are synthetic.
 
 [Open the interactive check](https://paid-by-value-kyuminkim.vercel.app/) · [Watch the new pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
 
@@ -28,7 +28,7 @@ Custom Track — Zama
 
 The [HackQuest project](https://www.hackquest.io/ko/projects/Paid-by-Value) received a submission success message for Zama. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
 
-The public Zama executor accepted 31 matching synthetic inputs and rejected two mismatches in read-only calls. The public application deployment and signed decryption are outstanding. [Testnet evidence](../evidence/testnet/README.md).
+The public Zama executor accepted 31 matching synthetic inputs and rejected two mismatches in read-only calls. The later testnet deployment and signed reads are documented in evidence/live97. [Testnet evidence](../evidence/testnet/README.md).
 
 ## Supporting project description
 

@@ -15,7 +15,7 @@
   "duration": 180,
   "frameCount": 5400,
   "frameRate": "30/1",
-  "sizeBytes": 8067306,
+  "sizeBytes": 7997190,
   "video": "h264",
   "pixelFormat": "yuv420p",
   "resolution": [
@@ -28,17 +28,17 @@
     "peak": "-7.5 dB",
     "silentIntervals": [
       "silence_start: 84.5162",
-      "silence_end: 85.5239 | silence_duration: 1.00769",
-      "silence_start: 149.259",
-      "silence_end: 150.326 | silence_duration: 1.06627"
+      "silence_end: 85.5239 | silence_duration: 1.00769"
     ]
   },
   "blackIntervals": [],
   "cues": 36,
   "reviewFrames": [
     "review/002s.jpg",
-    "review/137s.jpg",
-    "review/145s.jpg",
+    "review/027s.jpg",
+    "review/126s.jpg",
+    "review/134s.jpg",
+    "review/143s.jpg",
     "review/154s.jpg",
     "review/179s.jpg"
   ],

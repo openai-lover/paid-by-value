@@ -18,4 +18,4 @@ for(const [i,row] of d.cases.entries()){
  if(out.received!==BigInt(row.received)||out.count!==row.full||out.decision!==row.decision)stop('rejected','arithmetic mismatch')
  console.log({status:'verified',scope:'public synthetic arithmetic',case:row.id,calculated:out})
 }
-console.log('Live result inconclusive. Reproduce encrypted contract execution on a pinned fork with npm run fork.')
+console.log('Local arithmetic only. Run node scripts/check-live97.mjs to verify public receipts or npm run fork for the earlier fork.')

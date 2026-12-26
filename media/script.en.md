@@ -12,7 +12,7 @@
 
 00:00:23  The designated supplier has permission. The unrelated wallet does not.
 
-00:00:28  We checked permissions. Signed decryption is still pending.
+00:00:28  That permission check belongs to the earlier fork.
 
 00:00:33  In this public example, nine invoices were paid in full.
 
@@ -50,17 +50,17 @@
 
 00:02:00  The contract grants the next supplier access to that result.
 
-00:02:05  No public deployment or signed reading is claimed here.
+00:02:05  We also deployed a new book on BNB testnet.
 
-00:02:10  A missing signature could mean the user cancelled the request.
+00:02:10  Three suppliers registered ten encrypted invoices.
 
-00:02:15  Check the same handle again. Never repeat a payment to recover.
+00:02:15  The buyer submitted all ten matching requests.
 
-00:02:20  Now check a sample encrypted input on BNB testnet.
+00:02:20  Our test buyer decrypted nine transfers. They totaled nine hundred.
 
-00:02:25  Change the sender or contract and the executor rejects it.
+00:02:25  The reviewer decrypted the final decision. Two means eligible.
 
-00:02:30  Trusted accounting is simpler if everyone can share their books.
+00:02:30  The buyer could read the transfers, but not that decision.
 
 00:02:35  This check covers registered invoices. Other debts can go unseen.
 

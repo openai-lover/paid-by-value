@@ -1,10 +1,15 @@
 # Account check · SUBMITTED
 
+Select Check Zama testnet to verify the deployed book. Three test suppliers registered ten encrypted invoices. The buyer agreed to ten and paid nine. Its signed SDK read totaled 900 test units. After 30 closing steps the designated reviewer decrypted decision 2. The 899 example is a local comparison. All amounts and parties are synthetic.
+
+## Previous submission record
+
+
 2026-12-25 UTC · [Website](https://paid-by-value-kyuminkim.vercel.app/) · [Pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136670312096055563) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 The [HackQuest project](https://www.hackquest.io/ko/projects/Paid-by-Value) received a submission success message for Zama. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
 
-The public Zama executor accepted 31 matching synthetic inputs and rejected two mismatches in read-only calls. The public application deployment and signed decryption are outstanding. [Testnet evidence](../evidence/testnet/README.md).
+The public Zama executor accepted 31 matching synthetic inputs and rejected two mismatches in read-only calls. The later testnet deployment and signed reads are documented in evidence/live97. [Testnet evidence](../evidence/testnet/README.md).
 
 [Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
 

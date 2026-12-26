@@ -16,3 +16,13 @@ test('synthetic SDK transport distinguishes ACL failure, cancellation and stale 
  await assert.rejects(response,/session changed/)
  assert.throws(()=>new Session({} as ZamaSDK,{...context,chainId:56}))
 })
+test('euint8 decisions accept bounded SDK integers and never coerce unexpected responses',async()=>{
+ for(const value of [0,1,2,0n,1n,2n]){
+  const reader=session(async()=>({[handle]:value}))
+  assert.deepEqual(await reader.read(handle,async()=>true),{status:'decrypted',decision:Number(value)})
+ }
+ for(const value of [false,null,undefined,'2',-1,3,3n,NaN,1.5,Infinity]){
+  const reader=session(async()=>({[handle]:value}))
+  await assert.rejects(reader.read(handle,async()=>true),/Unexpected result/)
+ }
+})
