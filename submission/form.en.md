@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/paid-by-value
 
 App website URL — https://paid-by-value-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136421031875350578
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136670312096055563
 
 Video pitch URL — https://paid-by-value-kyuminkim.vercel.app/pitch.mp4
 

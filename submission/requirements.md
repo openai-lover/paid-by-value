@@ -1,6 +1,6 @@
 # Account check · SUBMITTED
 
-2026-12-25 UTC · [Website](https://paid-by-value-kyuminkim.vercel.app/) · [Pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136421031875350578) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+2026-12-25 UTC · [Website](https://paid-by-value-kyuminkim.vercel.app/) · [Pitch](https://paid-by-value-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136670312096055563) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 The [HackQuest project](https://www.hackquest.io/ko/projects/Paid-by-Value) received a submission success message for Zama. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
 
